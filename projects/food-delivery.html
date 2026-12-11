@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery Mobile App — Case Study | J Sanjay</title>
+  <meta
+    name="description"
+    content="UI/UX Design Case Study for Food Delivery Mobile App by J Sanjay: login and registration, restaurant discovery, food selection, and live order tracking."
+  />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html#home" class="brand-logo" aria-label="Back to J Sanjay Portfolio Home">
+        SANJAY<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#experience" class="nav-link">Experience</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#projects" class="nav-link is-active">Projects</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--sm" data-resume-trigger>
+          Download Resume
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="../index.html#home" class="nav-link">Home</a>
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#experience" class="nav-link">Experience</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+    <button type="button" class="btn btn--primary" data-resume-trigger>Download Resume</button>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero case-hero--food">
+      <div class="container">
+        <a href="../index.html#projects" class="case-breadcrumb">
+          &larr; Back to All Projects
+        </a>
+
+        <div class="project-badges" style="margin-bottom: 16px;">
+          <span class="project-category-pill project-category-pill--food">
+            Mobile App Design | UI/UX Design
+          </span>
+          <span class="concept-status-pill">Design Concept • Editable Case Study</span>
+        </div>
+
+        <h1 class="case-hero-title">Food Delivery Mobile App</h1>
+        <p class="case-hero-summary">
+          A warm, user-friendly mobile food ordering concept crafted in orange, cream, and crisp white tones—streamlining login and registration, restaurant discovery, food customization, and real-time order tracking.
+        </p>
+
+        <div class="case-meta-strip">
+          <div class="case-meta-card">
+            <span class="case-meta-label">Project Type</span>
+            <span class="case-meta-value">Mobile UI/UX Concept</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Role</span>
+            <span class="case-meta-value">UI/UX Designer (J Sanjay)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Tools</span>
+            <span class="case-meta-value">Figma (Mobile Screens &amp; Flow)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Platform</span>
+            <span class="case-meta-value">iOS / Android Mobile App</span>
+          </div>
+        </div>
+
+        <div class="case-cover-frame">
+          <button
+            type="button"
+            class="case-figure-btn"
+            style="border: none; border-radius: 0;"
+            data-lightbox
+            data-lightbox-src="../images/food-delivery/case-study-presentation.jpg"
+            data-lightbox-alt="Food Delivery Mobile App 6-screen UI/UX portfolio case study presentation"
+            data-lightbox-title="Food Delivery Mobile App — Case Study Presentation"
+            data-lightbox-caption="High-resolution portfolio presentation covering Welcome & Auth, Home Categories, Restaurant Browsing, Food Selection, Shopping Cart, and Order Tracking."
+          >
+            <img
+              src="../images/food-delivery/case-study-presentation.jpg"
+              alt="Food Delivery Mobile App 6-screen mobile UI/UX portfolio presentation"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-layout">
+        <aside class="case-toc" aria-label="Case Study Sections">
+          <h2 class="case-toc-title">Case Study Contents</h2>
+          <nav class="case-toc-list">
+            <a href="#overview" class="case-toc-link is-active">01. Project Overview</a>
+            <a href="#background" class="case-toc-link">02. Project Background</a>
+            <a href="#problem" class="case-toc-link">03. Problem Statement</a>
+            <a href="#goals" class="case-toc-link">04. Project Goals</a>
+            <a href="#audience" class="case-toc-link">05. Target Audience</a>
+            <a href="#research" class="case-toc-link">06. User Research</a>
+            <a href="#persona" class="case-toc-link">07. User Persona</a>
+            <a href="#journey" class="case-toc-link">08. User Journey Mapping</a>
+            <a href="#ia" class="case-toc-link">09. Information Architecture</a>
+            <a href="#wireframes" class="case-toc-link">10. Low-Fidelity Wireframes</a>
+            <a href="#process" class="case-toc-link">11. Design Process</a>
+            <a href="#hifi" class="case-toc-link">12. High-Fidelity UI Screens</a>
+            <a href="#prototype" class="case-toc-link">13. Interactive Prototype</a>
+            <a href="#final-design" class="case-toc-link">14. Final Design</a>
+            <a href="#challenges" class="case-toc-link">15. Challenges &amp; Learnings</a>
+          </nav>
+        </aside>
+
+        <div class="case-body">
+          <article class="case-section-card" id="overview">
+            <span class="case-step-num">01 / Project Overview</span>
+            <h2>Project Overview</h2>
+            <p>
+              This mobile app concept focuses on making meal discovery and delivery tracking effortless through uncluttered visual hierarchy, appetizing food card framing, and a low-friction checkout flow.
+            </p>
+            <ul class="case-bullet-list">
+              <li><strong>Key Screens:</strong> Login &amp; Registration, Restaurant Discovery Homepage, Food Selection &amp; Detail, Order Tracking.</li>
+              <li><strong>Visual Palette:</strong> Warm appetite-friendly orange, soft cream cards, clean white surfaces, and high-contrast typography.</li>
+              <li><strong>Project Status:</strong> Independent UI/UX design concept (non-client work).</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="background">
+            <span class="case-step-num">02 / Project Background</span>
+            <h2>Project Background</h2>
+            <p>
+              Many food delivery apps overwhelm users with promotional banners, dense menus, and cluttered tracking steps. This project explores a calmer, card-first mobile experience that helps hungry users go from browsing to order confirmation smoothly.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Add context on why you designed this mobile concept, whether it was part of your personal Figma practice, and which app patterns you explored.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="problem">
+            <span class="case-step-num">03 / Problem Statement</span>
+            <h2>Problem Statement</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Write your specific problem statement here—for example: "[Everyday mobile diners] struggle when meal discovery feeds feel noisy and post-order delivery steps lack clear visual milestones, leading to hesitation during checkout."
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="goals">
+            <span class="case-step-num">04 / Project Goals</span>
+            <h2>Project Goals</h2>
+            <ul class="case-bullet-list">
+              <li>Create a welcoming, fast login and registration experience.</li>
+              <li>Design a restaurant discovery homepage with clear imagery, category pills, and delivery cues.</li>
+              <li>Simplify food selection and dish customization without confusing pop-ups.</li>
+              <li>Provide a calm, step-by-step live order tracking interface.</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="audience">
+            <span class="case-step-num">05 / Target Audience</span>
+            <h2>Target Audience</h2>
+            <p>
+              College students, young professionals, and busy households who order everyday meals on mobile phones and value quick discovery, clear pricing visibility, and dependable delivery updates.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Refine this audience description with the exact user group you targeted during your Figma exploration.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="research">
+            <span class="case-step-num">06 / User Research</span>
+            <h2>User Research</h2>
+            <p>
+              Record your actual competitive benchmarking notes, informal interviews, or user feedback here without inventing metrics or fake research statistics.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Research Findings</span>
+              <p>
+                Summarize your real observations (e.g., comparing navigation clarity across existing food apps, noting pain points people mentioned about cart visibility or login friction).
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/research-persona.svg"
+                data-lightbox-alt="Food Delivery User Research and Persona Placeholder"
+                data-lightbox-title="Research &amp; Persona Placeholder — Food Delivery App"
+                data-lightbox-caption="Replace images/food-delivery/research-persona.svg with your FigJam research and persona export."
+              >
+                <img
+                  src="../images/food-delivery/research-persona.svg"
+                  alt="Editable placeholder for Food Delivery research notes and customer persona"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Ordering Research Notes &amp; Customer Persona (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="persona">
+            <span class="case-step-num">07 / User Persona</span>
+            <h2>User Persona</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Persona Details</span>
+              <p>
+                <strong>Persona Name:</strong> [Enter Persona Name] &nbsp;|&nbsp;
+                <strong>Profile:</strong> [e.g., Final-Year Student / Junior Developer] &nbsp;|&nbsp;
+                <strong>Goals:</strong> [Find nearby meals quickly; track order status clearly] &nbsp;|&nbsp;
+                <strong>Pain Points:</strong> [Cluttered menus, unclear delivery timing]. Update this card with your verified Figma persona.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/user-persona.svg"
+                data-lightbox-alt="Food Delivery Customer Persona Card Placeholder"
+                data-lightbox-title="User Persona — Food Delivery Mobile App"
+                data-lightbox-caption="Replace images/food-delivery/user-persona.svg with your exported Figma persona card."
+              >
+                <img
+                  src="../images/food-delivery/user-persona.svg"
+                  alt="Editable user persona placeholder card for Food Delivery Mobile App"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Customer User Persona Card (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="journey">
+            <span class="case-step-num">08 / User Journey Mapping</span>
+            <h2>User Journey Mapping</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Journey Stages</span>
+              <p>
+                Map your real flow steps here: <strong>Sign In / Onboarding</strong> &rarr; <strong>Search &amp; Browse Restaurants</strong> &rarr; <strong>Customize Dish &amp; Review Cart</strong> &rarr; <strong>Confirm Order &amp; Track Rider</strong>. Include user thoughts and UI solutions for each step.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="ia">
+            <span class="case-step-num">09 / Information Architecture</span>
+            <h2>Information Architecture</h2>
+            <p>
+              The mobile navigation keeps core journeys concise: Authentication &rarr; Home Discovery Feed &rarr; Restaurant Menu &amp; Dish Detail &rarr; Cart &amp; Live Order Tracker.
+            </p>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/wireframe-ia.svg"
+                data-lightbox-alt="Food Delivery User Flow and Low-Fidelity Wireframes Placeholder"
+                data-lightbox-title="User Flow &amp; Low-Fidelity Wireframes"
+                data-lightbox-caption="Replace images/food-delivery/wireframe-ia.svg with your Figma wireframes."
+              >
+                <img
+                  src="../images/food-delivery/wireframe-ia.svg"
+                  alt="User flow diagram and mobile low-fidelity wireframes for Food Delivery app"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Ordering User Flow &amp; Mobile Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="wireframes">
+            <span class="case-step-num">10 / Low-Fidelity Wireframes</span>
+            <h2>Low-Fidelity Wireframes</h2>
+            <p>
+              Wireframes established thumb-friendly bottom CTAs, consistent restaurant card ratios, and clear step progress on the tracking screen before styling began.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Wireframe Notes</span>
+              <p>
+                Add notes about iterations you made in your Figma wireframe stage (such as moving category chips higher or simplifying the add-to-cart bar).
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/wireframes.svg"
+                data-lightbox-alt="Food Delivery Low-Fidelity Mobile Wireframes Placeholder"
+                data-lightbox-title="Low-Fidelity Wireframes — Food Delivery App"
+                data-lightbox-caption="Replace images/food-delivery/wireframes.svg with your Figma low-fidelity wireframe frames."
+              >
+                <img
+                  src="../images/food-delivery/wireframes.svg"
+                  alt="Low-fidelity mobile wireframes placeholder for Food Delivery Mobile App"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Mobile Low-Fidelity Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="process">
+            <span class="case-step-num">11 / Design Process</span>
+            <h2>Design Process</h2>
+            <ul class="case-bullet-list">
+              <li><strong>Flow Simplification:</strong> Reduced taps between opening the app and selecting a meal.</li>
+              <li><strong>Color &amp; Typography:</strong> Paired bold Space Grotesk headings with clean Inter body labels over warm orange and cream surfaces.</li>
+              <li><strong>Card Modularity:</strong> Designed consistent restaurant cards, dish selectors, and status stepper blocks.</li>
+              <li><strong>Prototype Linking:</strong> Connected onboarding, browsing, dish selection, and tracking screens for end-to-end walkthroughs.</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="hifi">
+            <span class="case-step-num">12 / High-Fidelity UI Screens</span>
+            <h2>High-Fidelity Mobile UI Presentation</h2>
+            <p>
+              Six interactive smartphone screens styled in warm orange, crisp white, cream, and dark charcoal typography—covering onboarding, discovery, menu ratings, food customization, cart summary, and live delivery tracking.
+            </p>
+
+            <div class="food-board" aria-label="Food Delivery 6-Screen Mobile Showcase">
+              <div class="agri-board-header">
+                <div>
+                  <span class="food-board-pill">Food Delivery Concept • 6 Core Screens</span>
+                  <h3 style="font-size: 1.35rem; color: #25232C;">Food Delivery Mobile App</h3>
+                </div>
+                <div class="agri-feature-row">
+                  <span class="food-feature-chip">Login &amp; Registration</span>
+                  <span class="food-feature-chip">Categories &amp; Restaurants</span>
+                  <span class="food-feature-chip">Dish Selection</span>
+                  <span class="food-feature-chip">Cart &amp; Order Tracking</span>
+                </div>
+              </div>
+
+              <div class="agri-phones-grid">
+                <!-- Screen 1: Welcome, Login & Registration -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">01. Welcome &amp; Auth</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>CraveDrop</span>
+                        <span class="food-badge">Fresh Meals</span>
+                      </div>
+                      <div class="food-hero-art">
+                        <div style="font-size: 0.64rem; opacity: 0.9;">FAST &amp; FRESH DELIVERY</div>
+                        <div style="font-weight: 700; font-size: 1rem; margin: 3px 0;">Meals at Your Door</div>
+                        <div style="font-size: 0.68rem; opacity: 0.92;">Sign in or create an account to start ordering.</div>
+                      </div>
+                      <div class="food-segment">
+                        <button type="button" class="food-seg-btn is-active" data-food-seg="signin">Sign In</button>
+                        <button type="button" class="food-seg-btn" data-food-seg="register">Register</button>
+                      </div>
+                      <div class="phone-input-mock">sanjay@example.com</div>
+                      <div class="phone-input-mock">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+                      <button type="button" class="food-btn" id="food-auth-cta">Sign In</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 2: Home & Food Categories -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">02. Home &amp; Categories</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>Home</span>
+                        <span class="food-badge">Kuppam</span>
+                      </div>
+                      <div class="phone-input-mock">Search dishes or kitchens...</div>
+                      <div class="food-cat-row">
+                        <button type="button" class="food-cat-chip is-active" data-food-cat>All</button>
+                        <button type="button" class="food-cat-chip" data-food-cat>Bowls</button>
+                        <button type="button" class="food-cat-chip" data-food-cat>Pizza</button>
+                        <button type="button" class="food-cat-chip" data-food-cat>Burgers</button>
+                      </div>
+                      <div class="phone-card food-card-cream">
+                        <div class="food-dish-banner" style="height: 62px;">
+                          <div class="food-plate-art"><div class="food-plate-inner"></div></div>
+                        </div>
+                        <div style="font-weight: 700; margin-top: 6px;">Featured Local Kitchens</div>
+                        <div style="font-size: 0.66rem; color: #6E4736;">Freshly prepared combos • 25 min</div>
+                      </div>
+                      <div class="phone-card" style="display: flex; justify-content: space-between; align-items: center; margin-top: auto;">
+                        <div>
+                          <div style="font-weight: 700;">Spice Garden</div>
+                          <div style="font-size: 0.64rem; color: #6E4736;">South Indian &bull; 20 min</div>
+                        </div>
+                        <span class="food-badge">4.8 &#9733;</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 3: Restaurant Browsing -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">03. Restaurant Browse</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>Top Restaurants</span>
+                        <span class="food-badge">Nearby</span>
+                      </div>
+                      <div class="phone-card">
+                        <div class="food-dish-banner" style="height: 64px;">
+                          <div class="food-plate-art"><div class="food-plate-inner"></div></div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 6px;">
+                          <strong>Greenhouse Kitchen</strong>
+                          <span class="food-badge">4.8 &#9733;</span>
+                        </div>
+                        <div style="font-size: 0.64rem; color: #6E4736;">Fresh Bowls &bull; 25 min</div>
+                      </div>
+                      <div class="phone-card food-card-cream" style="margin-top: auto;">
+                        <div class="food-dish-banner" style="height: 64px; background: linear-gradient(135deg, #FFD6BA 0%, #FFB088 100%);">
+                          <div class="food-plate-art"><div class="food-plate-inner"></div></div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 6px;">
+                          <strong>Trattoria Bistro</strong>
+                          <span class="food-badge">4.6 &#9733;</span>
+                        </div>
+                        <div style="font-size: 0.64rem; color: #6E4736;">Artisan Meals &bull; 30 min</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Food Selection & Product Details -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">04. Food Selection</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>Dish Detail</span>
+                        <span class="food-badge">4.9 &#9733;</span>
+                      </div>
+                      <div class="food-dish-banner">
+                        <div class="food-plate-art"><div class="food-plate-inner"></div></div>
+                      </div>
+                      <div>
+                        <div style="font-weight: 700; font-size: 0.88rem;">Signature Herb Bowl</div>
+                        <div style="color: #FF6B35; font-weight: 700; margin: 2px 0;">[Price Placeholder]</div>
+                        <div style="font-size: 0.65rem; color: #6E4736;">Roasted greens, warm grains &amp; citrus herb dressing.</div>
+                      </div>
+                      <div style="display: flex; align-items: center; justify-content: space-between;">
+                        <span style="font-weight: 600;">Quantity</span>
+                        <div class="food-qty-bar">
+                          <button type="button" class="food-qty-btn" data-food-qty-step="-1" aria-label="Decrease quantity">-</button>
+                          <span id="food-demo-qty">1</span>
+                          <button type="button" class="food-qty-btn" data-food-qty-step="1" aria-label="Increase quantity">+</button>
+                        </div>
+                      </div>
+                      <button type="button" class="food-btn" id="food-add-cart-btn">Add to Cart</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 5: Shopping Cart & Order Summary -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">05. Shopping Cart</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>My Cart</span>
+                        <span class="food-badge">2 Items</span>
+                      </div>
+                      <div class="phone-card" style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                          <div style="font-weight: 700;">Signature Herb Bowl</div>
+                          <div style="font-size: 0.64rem; color: #6E4736;">Regular &bull; Qty 1</div>
+                        </div>
+                        <span class="food-badge">Selected</span>
+                      </div>
+                      <div class="phone-card" style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                          <div style="font-weight: 700;">Artisan Flatbread</div>
+                          <div style="font-size: 0.64rem; color: #6E4736;">Thin Crust &bull; Qty 1</div>
+                        </div>
+                        <span class="food-badge">Selected</span>
+                      </div>
+                      <div class="phone-card food-card-cream" style="display: grid; gap: 5px;">
+                        <div style="font-weight: 700;">Order Summary</div>
+                        <div style="display: flex; justify-content: space-between; font-size: 0.66rem; color: #6E4736;">
+                          <span>Item Subtotal</span><strong>[Placeholder]</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; font-size: 0.66rem; color: #6E4736;">
+                          <span>Delivery Fee</span><strong>Free</strong>
+                        </div>
+                      </div>
+                      <div class="food-btn" role="presentation">Proceed to Checkout</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 6: Order Tracking -->
+                <div class="agri-phone-col">
+                  <span class="food-screen-tag">06. Order Tracking</span>
+                  <div class="phone-device">
+                    <div class="phone-screen food-phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="food-app-header">
+                        <span>Live Tracking</span>
+                        <span class="food-badge">On Time</span>
+                      </div>
+                      <div class="food-track-map">
+                        <svg viewBox="0 0 200 84" width="100%" height="100%" aria-hidden="true">
+                          <path d="M24 64 C66 20, 126 58, 172 22" fill="none" stroke="#FF6B35" stroke-width="3.5" stroke-dasharray="6 4" stroke-linecap="round"/>
+                          <circle cx="24" cy="64" r="6" fill="#25232C"/>
+                          <circle cx="172" cy="22" r="7" fill="#FF6B35"/>
+                        </svg>
+                      </div>
+                      <div class="phone-card food-card-cream">
+                        <div style="font-size: 0.64rem; color: #B84214; font-weight: 700;">ESTIMATED ARRIVAL</div>
+                        <div style="font-weight: 700; font-size: 0.96rem;">Arriving in 12 mins</div>
+                      </div>
+                      <div class="phone-card" style="display: grid; gap: 7px;">
+                        <div class="food-track-step"><span class="food-track-dot is-done"></span>Order Confirmed</div>
+                        <div class="food-track-step"><span class="food-track-dot is-done"></span>Preparing Meal</div>
+                        <div class="food-track-step"><span class="food-track-dot is-done"></span>Out for Delivery</div>
+                        <div class="food-track-step" style="color: #8C7667;"><span class="food-track-dot"></span>Delivered</div>
+                      </div>
+                      <div class="food-btn" style="background: #25232C;" role="presentation">Contact Delivery Partner</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/case-study-presentation.jpg"
+                data-lightbox-alt="Food Delivery Mobile App high-resolution UI/UX presentation board"
+                data-lightbox-title="Full Presentation Board — Food Delivery Mobile App"
+                data-lightbox-caption="High-resolution portfolio presentation featuring all six mobile app screens in orange, cream, and white."
+              >
+                <img
+                  src="../images/food-delivery/case-study-presentation.jpg"
+                  alt="High-resolution Food Delivery Mobile App portfolio presentation board"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                High-Resolution Presentation Board (click to inspect full screen).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="prototype">
+            <span class="case-step-num">13 / Interactive Prototype</span>
+            <h2>Interactive Prototype</h2>
+            <p>
+              Interactive transitions link user login, category filtering, dish addition, and live delivery step progress inside Figma.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Figma Prototype Link</span>
+              <p>
+                Insert your shareable Figma prototype URL or embed frame here when ready.
+              </p>
+            </div>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/prototype-final.svg"
+                data-lightbox-alt="Food Delivery Prototype Flow and Final Mockup Placeholder"
+                data-lightbox-title="Prototype Flow &amp; Final Mockup — Food Delivery App"
+                data-lightbox-caption="Replace images/food-delivery/prototype-final.svg with your Figma prototype noodles and final mobile showcase."
+              >
+                <img
+                  src="../images/food-delivery/prototype-final.svg"
+                  alt="Interactive prototype flow and final device presentation placeholder for Food Delivery app"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Interactive Prototype Flow &amp; Final Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="final-design">
+            <span class="case-step-num">14 / Final Design</span>
+            <h2>Final Design</h2>
+            <p>
+              The final concept achieves a warm, approachable food-ordering aesthetic with clear visual hierarchy across authentication, browsing, dish selection, and delivery tracking.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Final Showcase Notes</span>
+              <p>
+                Replace placeholders with your high-resolution food photography mockups and summarize any design system components (buttons, food cards, badges) you created in Figma.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/food-delivery/final-mockup.svg"
+                data-lightbox-alt="Food Delivery Final Mobile Mockups Placeholder"
+                data-lightbox-title="Final Design Mockups — Food Delivery Mobile App"
+                data-lightbox-caption="Replace images/food-delivery/final-mockup.svg with your final rendered mobile mockups."
+              >
+                <img
+                  src="../images/food-delivery/final-mockup.svg"
+                  alt="Final mobile device mockups placeholder for Food Delivery Mobile App"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Final Mobile Device Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="challenges">
+            <span class="case-step-num">15 / Challenges and Learnings</span>
+            <h2>Challenges and Learnings</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Honest Reflections</span>
+              <p>
+                Document your real takeaways from designing this app—such as maintaining contrast on warm orange/cream palettes, balancing rich food imagery with concise text, and keeping mobile navigation intuitive. Do not invent user testing scores unless actually conducted.
+              </p>
+            </div>
+          </article>
+
+          <nav class="case-next-nav" aria-label="Case Study Navigation">
+            <a href="smart-irrigation.html" class="case-nav-card">
+              <span class="case-nav-label">&larr; Previous Case Study</span>
+              <span class="case-nav-title">Smart Irrigation Management App</span>
+            </a>
+            <a href="ecommerce.html" class="case-nav-card">
+              <span class="case-nav-label">Next Case Study &rarr;</span>
+              <span class="case-nav-title">E-Commerce Website</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-credit">Designed &amp; Created by J Sanjay.</p>
+        <p class="footer-role">Aspiring UI/UX Designer • Kuppam, Andhra Pradesh, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:chintusanjay23@gmail.com" class="footer-icon-link" aria-label="Email J Sanjay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/sanjay-jayakumar-8484802bb" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/sanjay-2305" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 J Sanjay. All rights reserved.</span>
+        <span>Food Delivery Mobile App — Case Study</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="lightbox-title">Image Preview</h3>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Close modal">&times;</button>
+      </div>
+      <img src="" alt="" id="lightbox-image" class="lightbox-img" />
+      <p id="lightbox-caption" style="margin-top: 12px; color: var(--muted); font-size: 0.92rem;"></p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <h3 id="resume-modal-title">Resume PDF Placeholder</h3>
+        <button type="button" class="modal-close" id="resume-close" aria-label="Close modal">&times;</button>
+      </div>
+      <p style="color: var(--muted);">
+        No PDF resume has been attached yet. Place your PDF at <code>assets/J-Sanjay-Resume.pdf</code> and update <code>SITE_CONFIG.resumePdfUrl</code> inside <code>script.js</code>.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;">
+        <a href="../index.html#contact" class="btn btn--primary btn--sm">Go to Contact</a>
+        <a href="mailto:chintusanjay23@gmail.com?subject=Resume%20Request%20-%20J%20Sanjay" class="btn btn--secondary btn--sm">Email Directly</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

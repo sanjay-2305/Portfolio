@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Irrigation Management App — Case Study | J Sanjay</title>
+  <meta
+    name="description"
+    content="UI/UX Design Case Study for Smart Irrigation Management App by J Sanjay: farmer dashboard, water monitoring, irrigation scheduling, and weather concept."
+  />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html#home" class="brand-logo" aria-label="Back to J Sanjay Portfolio Home">
+        SANJAY<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#experience" class="nav-link">Experience</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#projects" class="nav-link is-active">Projects</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--sm" data-resume-trigger>
+          Download Resume
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="../index.html#home" class="nav-link">Home</a>
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#experience" class="nav-link">Experience</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+    <button type="button" class="btn btn--primary" data-resume-trigger>Download Resume</button>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== CASE STUDY HERO ==================== -->
+    <section class="case-hero case-hero--agri">
+      <div class="container">
+        <a href="../index.html#projects" class="case-breadcrumb">
+          &larr; Back to All Projects
+        </a>
+
+        <div class="project-badges" style="margin-bottom: 16px;">
+          <span class="project-category-pill project-category-pill--agri">
+            UI/UX Design | Agriculture Technology
+          </span>
+          <span class="concept-status-pill">Design Concept • Editable Case Study</span>
+        </div>
+
+        <h1 class="case-hero-title">Smart Irrigation Management App</h1>
+        <p class="case-hero-summary">
+          A smart irrigation management application concept designed to help farmers monitor water requirements and manage irrigation activities across mobile and dashboard screens through an accessible, natural green-and-white interface.
+        </p>
+
+        <div class="case-meta-strip">
+          <div class="case-meta-card">
+            <span class="case-meta-label">Project Type</span>
+            <span class="case-meta-value">UI/UX Design Concept</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Role</span>
+            <span class="case-meta-value">UI/UX Designer (J Sanjay)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Tools</span>
+            <span class="case-meta-value">Figma (Wireframes &amp; UI)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Platforms</span>
+            <span class="case-meta-value">Mobile App &amp; Web Dashboard</span>
+          </div>
+        </div>
+
+        <div class="case-cover-frame">
+          <button
+            type="button"
+            class="case-figure-btn"
+            style="border: none; border-radius: 0;"
+            data-lightbox
+            data-lightbox-src="../images/smart-irrigation/case-study-presentation.jpg"
+            data-lightbox-alt="Smart Irrigation Management App 5-screen mobile UI/UX portfolio presentation"
+            data-lightbox-title="Smart Irrigation Management App — Case Study Presentation"
+            data-lightbox-caption="High-resolution agricultural technology portfolio presentation featuring Welcome & Login, Farmer Dashboard, Water Monitoring, Irrigation Schedule, and Weather Insights."
+          >
+            <img
+              src="../images/smart-irrigation/case-study-presentation.jpg"
+              alt="Smart Irrigation Management App 5-screen mobile UI/UX case study presentation"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CASE STUDY BODY ==================== -->
+    <section class="section">
+      <div class="container case-layout">
+        <!-- Sticky Table of Contents -->
+        <aside class="case-toc" aria-label="Case Study Sections">
+          <h2 class="case-toc-title">Case Study Contents</h2>
+          <nav class="case-toc-list">
+            <a href="#overview" class="case-toc-link is-active">01. Project Overview</a>
+            <a href="#background" class="case-toc-link">02. Project Background</a>
+            <a href="#problem" class="case-toc-link">03. Problem Statement</a>
+            <a href="#goals" class="case-toc-link">04. Project Goals</a>
+            <a href="#audience" class="case-toc-link">05. Target Audience</a>
+            <a href="#research" class="case-toc-link">06. User Research</a>
+            <a href="#persona" class="case-toc-link">07. User Persona</a>
+            <a href="#journey" class="case-toc-link">08. User Journey Mapping</a>
+            <a href="#ia" class="case-toc-link">09. Information Architecture</a>
+            <a href="#wireframes" class="case-toc-link">10. Low-Fidelity Wireframes</a>
+            <a href="#process" class="case-toc-link">11. Design Process</a>
+            <a href="#hifi" class="case-toc-link">12. High-Fidelity UI Screens</a>
+            <a href="#prototype" class="case-toc-link">13. Interactive Prototype</a>
+            <a href="#final-design" class="case-toc-link">14. Final Design</a>
+            <a href="#challenges" class="case-toc-link">15. Challenges &amp; Learnings</a>
+          </nav>
+        </aside>
+
+        <!-- Narrative Sections (All 15 Required Sections) -->
+        <div class="case-body">
+          <!-- 1. Project Overview -->
+          <article class="case-section-card" id="overview">
+            <span class="case-step-num">01 / Project Overview</span>
+            <h2>Project Overview</h2>
+            <p>
+              This concept project explores how a clean, intuitive digital interface can help farmers monitor water levels, check field moisture conditions, review upcoming weather updates, and schedule irrigation cycles without unnecessary complexity.
+            </p>
+            <ul class="case-bullet-list">
+              <li><strong>Core Modules:</strong> Farmer Dashboard, Water Monitoring, Irrigation Scheduling, Weather Information.</li>
+              <li><strong>Visual Theme:</strong> Agriculture-inspired green, crisp white, and natural highlight tones for high outdoor readability.</li>
+              <li><strong>Project Status:</strong> Independent UI/UX design concept (not a commercial client deployment).</li>
+            </ul>
+          </article>
+
+          <!-- 2. Project Background -->
+          <article class="case-section-card" id="background">
+            <span class="case-step-num">02 / Project Background</span>
+            <h2>Project Background</h2>
+            <p>
+              Agricultural tools often suffer from dense technical dashboards that are difficult to read in daily field conditions. The motivation behind this design concept was to translate water monitoring and pump scheduling workflows into clear cards, legible typography, and simple icons suitable for everyday farming tasks.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Add 2–3 sentences describing what inspired you to choose Smart Irrigation (for example, local agricultural context around Kuppam, academic coursework, or a personal Figma challenge) and the timeline you worked on it.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Problem Statement -->
+          <article class="case-section-card" id="problem">
+            <span class="case-step-num">03 / Problem Statement</span>
+            <h2>Problem Statement</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Write your concise problem statement here based on the exact challenge you framed in Figma—e.g., "[Target farmer user] needs a straightforward way to check field water availability, upcoming weather, and irrigation timers in one place because manual switching or cluttered tools make planning difficult."
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Project Goals -->
+          <article class="case-section-card" id="goals">
+            <span class="case-step-num">04 / Project Goals</span>
+            <h2>Project Goals</h2>
+            <ul class="case-bullet-list">
+              <li>Design an intuitive farmer dashboard that prioritizes urgent field and water status first.</li>
+              <li>Present water monitoring data using visual cards and easy-to-scan charts.</li>
+              <li>Simplify irrigation scheduling with clear time slots, zone labels, and quick pause/start actions.</li>
+              <li>Integrate local weather information clearly so irrigation plans align with rain or heat conditions.</li>
+              <li>Support both desktop dashboard overview and on-the-go mobile control screens.</li>
+            </ul>
+          </article>
+
+          <!-- 5. Target Audience -->
+          <article class="case-section-card" id="audience">
+            <span class="case-step-num">05 / Target Audience</span>
+            <h2>Target Audience</h2>
+            <p>
+              Primary users are small-to-medium farm owners and field caretakers who check water reserves and crop watering schedules daily using smartphones, as well as farm supervisors reviewing multi-zone charts on a desktop dashboard.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Customize with specific user attributes you focused on (e.g., preferred language clarity, smartphone familiarity, outdoor sunlight legibility needs).
+              </p>
+            </div>
+          </article>
+
+          <!-- 6. User Research -->
+          <article class="case-section-card" id="research">
+            <span class="case-step-num">06 / User Research</span>
+            <h2>User Research</h2>
+            <p>
+              Use this section to document only real interviews, field observations, or secondary desk research you conducted—never invent survey percentages or fake interview quotes.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Research Findings</span>
+              <p>
+                Document your actual research method (e.g., conversations with farmers, secondary reading on irrigation apps, competitive UI audit of 2–3 agriculture apps) and the key observations you uncovered.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/research-persona.svg"
+                data-lightbox-alt="Smart Irrigation User Research and Persona Placeholder"
+                data-lightbox-title="Research &amp; Persona Placeholder — Smart Irrigation"
+                data-lightbox-caption="Replace images/smart-irrigation/research-persona.svg with your FigJam board or Figma persona export."
+              >
+                <img
+                  src="../images/smart-irrigation/research-persona.svg"
+                  alt="Editable placeholder for Smart Irrigation user research notes and farmer persona"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Research notes &amp; Farmer Persona board (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 7. User Persona -->
+          <article class="case-section-card" id="persona">
+            <span class="case-step-num">07 / User Persona</span>
+            <h2>User Persona</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Persona Details</span>
+              <p>
+                <strong>Persona Name:</strong> [Enter Persona Name] &nbsp;|&nbsp;
+                <strong>Role:</strong> [e.g., Independent Crop Farmer] &nbsp;|&nbsp;
+                <strong>Goals:</strong> [Monitor water tank/soil status quickly; avoid over- or under-watering] &nbsp;|&nbsp;
+                <strong>Frustrations:</strong> [Complex menus, small text, unpredictable weather changes]. Replace the visual placeholder below with your exported Figma persona card.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/user-persona.svg"
+                data-lightbox-alt="Smart Irrigation Farmer User Persona Card Placeholder"
+                data-lightbox-title="User Persona — Smart Irrigation"
+                data-lightbox-caption="Replace images/smart-irrigation/user-persona.svg with your exported Figma persona card."
+              >
+                <img
+                  src="../images/smart-irrigation/user-persona.svg"
+                  alt="Editable user persona placeholder card for Smart Irrigation Management App"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Farmer User Persona Card (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 8. User Journey Mapping -->
+          <article class="case-section-card" id="journey">
+            <span class="case-step-num">08 / User Journey Mapping</span>
+            <h2>User Journey Mapping</h2>
+            <p>
+              Mapping the farmer's daily touchpoints from morning check-in through scheduling and rain adjustments ensures each screen supports a clear next step.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Journey Stages</span>
+              <p>
+                Fill in the stages from your Figma journey map: <strong>Stage 1:</strong> Morning Status Check &rarr; <strong>Stage 2:</strong> Reviewing Moisture &amp; Water Reserve &rarr; <strong>Stage 3:</strong> Checking Weather Forecast &rarr; <strong>Stage 4:</strong> Setting or Pausing Irrigation Schedule. Note user emotions and design opportunities at each stage.
+              </p>
+            </div>
+          </article>
+
+          <!-- 9. Information Architecture -->
+          <article class="case-section-card" id="ia">
+            <span class="case-step-num">09 / Information Architecture</span>
+            <h2>Information Architecture</h2>
+            <p>
+              The navigation hierarchy organizes core tasks into four primary hubs—<strong>Dashboard Overview</strong>, <strong>Water Monitoring</strong>, <strong>Irrigation Scheduling</strong>, and <strong>Weather Advisory</strong>—so critical pump and tank data stay one tap away.
+            </p>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/wireframe-ia.svg"
+                data-lightbox-alt="Smart Irrigation Information Architecture and Low-Fidelity Wireframes Placeholder"
+                data-lightbox-title="Information Architecture &amp; Low-Fidelity Wireframes"
+                data-lightbox-caption="Replace images/smart-irrigation/wireframe-ia.svg with your Figma sitemap and wireframe frames."
+              >
+                <img
+                  src="../images/smart-irrigation/wireframe-ia.svg"
+                  alt="Information architecture diagram and low-fidelity wireframe placeholders for Smart Irrigation app"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Sitemap &amp; Low-Fidelity Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 10. Low-Fidelity Wireframes -->
+          <article class="case-section-card" id="wireframes">
+            <span class="case-step-num">10 / Low-Fidelity Wireframes</span>
+            <h2>Low-Fidelity Wireframes</h2>
+            <p>
+              Early grayscale wireframes tested card hierarchy, chart placement, and bottom navigation labels before applying color or iconography.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Wireframe Notes</span>
+              <p>
+                Describe what layout decisions changed between your paper/lo-fi sketches and mid-fidelity wireframes (for example, simplifying data density on mobile vs. keeping multi-panel charts on the desktop dashboard).
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/wireframes.svg"
+                data-lightbox-alt="Smart Irrigation Low-Fidelity Wireframes Placeholder"
+                data-lightbox-title="Low-Fidelity Wireframes — Smart Irrigation"
+                data-lightbox-caption="Replace images/smart-irrigation/wireframes.svg with your Figma low-fidelity wireframe screens."
+              >
+                <img
+                  src="../images/smart-irrigation/wireframes.svg"
+                  alt="Low-fidelity wireframes placeholder for Smart Irrigation desktop and mobile screens"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Low-Fidelity Desktop &amp; Mobile Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 11. Design Process -->
+          <article class="case-section-card" id="process">
+            <span class="case-step-num">11 / Design Process</span>
+            <h2>Design Process</h2>
+            <p>
+              The concept followed a structured user-centered UI/UX workflow:
+            </p>
+            <ul class="case-bullet-list">
+              <li><strong>Define Scope:</strong> Focused on the 4 essential farmer workflows (Dashboard, Water Monitoring, Scheduling, Weather).</li>
+              <li><strong>Visual System:</strong> Chose high-contrast natural greens, soft mint cards, clean white surfaces, and clear icon pairing for outdoor legibility.</li>
+              <li><strong>Component Design:</strong> Built reusable KPI cards, progress rings, weekly flow bars, and schedule toggle cards in Figma.</li>
+              <li><strong>Responsive Adaptation:</strong> Translated the analytical desktop farmer dashboard into thumb-friendly mobile action screens.</li>
+            </ul>
+          </article>
+
+          <!-- 12. High-Fidelity UI Screens -->
+          <article class="case-section-card" id="hifi">
+            <span class="case-step-num">12 / High-Fidelity UI Screens</span>
+            <h2>High-Fidelity Mobile UI Presentation</h2>
+            <p>
+              Five interactive smartphone screens showcasing the agricultural technology theme in natural forest green, pure white, and light earthy sand tones. Toggle pump controls, schedules, or calendar dates directly inside the mockups below.
+            </p>
+
+            <div class="agri-board" aria-label="Smart Irrigation 5-Screen Mobile Showcase">
+              <div class="agri-board-header">
+                <div>
+                  <span class="agri-board-pill">AgriTech Concept • 5 Core Screens</span>
+                  <h3 style="font-size: 1.35rem; color: #1B4332;">Smart Irrigation Management App</h3>
+                </div>
+                <div class="agri-feature-row">
+                  <span class="agri-feature-chip">Welcome &amp; Login</span>
+                  <span class="agri-feature-chip">Farmer Dashboard</span>
+                  <span class="agri-feature-chip">Water Monitoring</span>
+                  <span class="agri-feature-chip">Irrigation Scheduling</span>
+                  <span class="agri-feature-chip">Weather Info</span>
+                </div>
+              </div>
+
+              <div class="agri-phones-grid">
+                <!-- Screen 1: Welcome & Login -->
+                <div class="agri-phone-col">
+                  <span class="agri-screen-tag">01. Welcome &amp; Login</span>
+                  <div class="phone-device">
+                    <div class="phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="phone-app-header">
+                        <span>AgroFlow</span>
+                        <span class="phone-status-badge">AgriTech</span>
+                      </div>
+                      <div class="phone-hero-banner">
+                        <div style="font-size: 0.65rem; opacity: 0.85; letter-spacing: 0.06em;">SMART FARM CARE</div>
+                        <div style="font-weight: 700; font-size: 1.05rem; margin: 4px 0;">Welcome Back</div>
+                        <div style="font-size: 0.7rem; opacity: 0.9;">Manage crops, water &amp; schedules from the field.</div>
+                      </div>
+                      <div class="phone-card phone-card--sand">
+                        <div style="font-weight: 700; color: #1B4332; margin-bottom: 6px;">Sign In to Your Farm</div>
+                        <div class="phone-input-mock" style="margin-bottom: 6px;">farmer@agroflow.app</div>
+                        <div class="phone-input-mock">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div>
+                      </div>
+                      <div class="phone-card phone-card--mint" style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 600; color: #1B4332;">Language</span>
+                        <span style="font-weight: 700; color: #2D6A4F;">English / Regional</span>
+                      </div>
+                      <div class="phone-btn" role="presentation">Sign In</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 2: Farmer Dashboard -->
+                <div class="agri-phone-col">
+                  <span class="agri-screen-tag">02. Farmer Dashboard</span>
+                  <div class="phone-device">
+                    <div class="phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="phone-app-header">
+                        <span>Field Overview</span>
+                        <span class="phone-status-badge">
+                          <span class="phone-status-dot" aria-hidden="true"></span>
+                          <span id="demo-pump-status">Irrigation Active</span>
+                        </span>
+                      </div>
+                      <div class="phone-two-col">
+                        <div class="phone-card">
+                          <div style="font-size: 0.64rem; color: #52796F; font-weight: 600;">PLOT A • CROP</div>
+                          <div style="font-weight: 700; font-size: 0.85rem; margin: 2px 0;">Tomatoes</div>
+                          <div style="color: #2D6A4F; font-weight: 700;">Moisture: 78%</div>
+                        </div>
+                        <div class="phone-card">
+                          <div style="font-size: 0.64rem; color: #52796F; font-weight: 600;">PLOT B • CROP</div>
+                          <div style="font-weight: 700; font-size: 0.85rem; margin: 2px 0;">Wheat</div>
+                          <div style="color: #2D6A4F; font-weight: 700;">Moisture: 64%</div>
+                        </div>
+                      </div>
+                      <div class="phone-card" style="text-align: center;">
+                        <div style="font-weight: 700; color: #1B4332; margin-bottom: 4px;">Average Soil Moisture</div>
+                        <div class="phone-gauge-ring">
+                          <div class="phone-gauge-inner">
+                            <strong style="font-size: 1rem; color: #1B4332;">72%</strong>
+                            <span style="font-size: 0.6rem; color: #40916C;">Optimal</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="phone-card phone-card--mint" style="display: flex; align-items: center; justify-content: space-between; margin-top: auto;">
+                        <div>
+                          <div style="font-weight: 700; color: #1B4332;">Main Pump Control</div>
+                          <div style="font-size: 0.66rem; color: #52796F;">Tap to toggle pump</div>
+                        </div>
+                        <button
+                          type="button"
+                          class="phone-toggle-btn"
+                          data-demo-toggle
+                          data-demo-status-target="demo-pump-status"
+                          data-on-text="Irrigation Active"
+                          data-off-text="Pump Paused"
+                          aria-pressed="true"
+                          aria-label="Toggle demo main irrigation pump"
+                        ></button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 3: Water Monitoring -->
+                <div class="agri-phone-col">
+                  <span class="agri-screen-tag">03. Water Monitoring</span>
+                  <div class="phone-device">
+                    <div class="phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="phone-app-header">
+                        <span>Water Monitoring</span>
+                        <span class="phone-status-badge">Live</span>
+                      </div>
+                      <div class="phone-card" style="text-align: center;">
+                        <div style="font-size: 0.66rem; color: #52796F; font-weight: 600;">RESERVE TANK LEVEL</div>
+                        <div class="phone-gauge-ring" style="background: conic-gradient(#2D6A4F 0 84%, #D8F3DC 84% 100%);">
+                          <div class="phone-gauge-inner">
+                            <strong style="font-size: 1rem; color: #1B4332;">84%</strong>
+                            <span style="font-size: 0.58rem; color: #52796F;">12,400 L</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="phone-card">
+                        <div style="font-weight: 700; color: #1B4332;">Weekly Water Usage (L)</div>
+                        <div class="phone-bar-chart" aria-hidden="true">
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 55%;"></div><span>M</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 70%;"></div><span>T</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 45%;"></div><span>W</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill phone-bar-fill--peak" style="height: 90%;"></div><span>T</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 62%;"></div><span>F</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 48%;"></div><span>S</span></div>
+                          <div class="phone-bar-col"><div class="phone-bar-fill" style="height: 75%;"></div><span>S</span></div>
+                        </div>
+                      </div>
+                      <div class="phone-two-col" style="margin-top: auto;">
+                        <div class="phone-card phone-card--mint">
+                          <div style="font-size: 0.62rem; color: #52796F;">Weekly Total</div>
+                          <strong style="color: #1B4332;">3,250 L</strong>
+                        </div>
+                        <div class="phone-card phone-card--sand">
+                          <div style="font-size: 0.62rem; color: #52796F;">Flow Rate</div>
+                          <strong style="color: #1B4332;">42 L/min</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Irrigation Scheduling -->
+                <div class="agri-phone-col">
+                  <span class="agri-screen-tag">04. Irrigation Schedule</span>
+                  <div class="phone-device">
+                    <div class="phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="phone-app-header">
+                        <span>Schedule</span>
+                        <span class="phone-status-badge">Auto</span>
+                      </div>
+                      <div class="phone-card phone-card--sand">
+                        <div style="font-weight: 700; color: #1B4332; margin-bottom: 6px;">Select Date</div>
+                        <div class="phone-calendar-row">
+                          <button type="button" class="phone-cal-day" data-cal-day>Mon<br><strong>10</strong></button>
+                          <button type="button" class="phone-cal-day" data-cal-day>Tue<br><strong>11</strong></button>
+                          <button type="button" class="phone-cal-day is-selected" data-cal-day>Wed<br><strong>12</strong></button>
+                          <button type="button" class="phone-cal-day" data-cal-day>Thu<br><strong>13</strong></button>
+                          <button type="button" class="phone-cal-day" data-cal-day>Fri<br><strong>14</strong></button>
+                        </div>
+                      </div>
+                      <div class="phone-card" style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+                        <div>
+                          <div style="font-weight: 700; color: #1B4332;">06:00 AM &bull; 25 min</div>
+                          <div style="font-size: 0.66rem; color: #52796F;">Plot A &bull; Drip Mode</div>
+                        </div>
+                        <button type="button" class="phone-toggle-btn" data-demo-toggle aria-pressed="true" aria-label="Toggle 06:00 AM irrigation schedule"></button>
+                      </div>
+                      <div class="phone-card" style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+                        <div>
+                          <div style="font-weight: 700; color: #1B4332;">05:30 PM &bull; 20 min</div>
+                          <div style="font-size: 0.66rem; color: #52796F;">Plot B &bull; Sprinkler</div>
+                        </div>
+                        <button type="button" class="phone-toggle-btn" data-demo-toggle aria-pressed="true" aria-label="Toggle 05:30 PM irrigation schedule"></button>
+                      </div>
+                      <div class="phone-card phone-card--mint" style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
+                        <div>
+                          <div style="font-weight: 700; color: #1B4332;">Rain Auto-Skip</div>
+                          <div style="font-size: 0.66rem; color: #52796F;">Pause if rainfall &gt; 5mm</div>
+                        </div>
+                        <button type="button" class="phone-toggle-btn" data-demo-toggle aria-pressed="true" aria-label="Toggle automatic rain skip"></button>
+                      </div>
+                      <div class="phone-btn" role="presentation">+ Add Time Slot</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 5: Weather Information -->
+                <div class="agri-phone-col">
+                  <span class="agri-screen-tag">05. Weather Info</span>
+                  <div class="phone-device">
+                    <div class="phone-screen">
+                      <div class="phone-notch" aria-hidden="true"></div>
+                      <div class="phone-app-header">
+                        <span>Weather Insights</span>
+                        <span class="phone-status-badge">Field Zone</span>
+                      </div>
+                      <div class="phone-card phone-card--sand" style="text-align: center; padding: 14px 10px;">
+                        <div style="font-size: 0.64rem; color: #705200; font-weight: 700;">PARTLY CLOUDY</div>
+                        <div style="font-size: 1.65rem; font-weight: 700; color: #1B4332; line-height: 1.15; margin: 4px 0;">28&deg;C</div>
+                        <div style="font-size: 0.68rem; color: #52796F;">Good window for morning irrigation</div>
+                      </div>
+                      <div class="phone-two-col">
+                        <div class="phone-card phone-card--mint">
+                          <div style="font-size: 0.62rem; color: #52796F;">Humidity</div>
+                          <strong style="font-size: 0.95rem; color: #1B4332;">64%</strong>
+                        </div>
+                        <div class="phone-card phone-card--mint">
+                          <div style="font-size: 0.62rem; color: #52796F;">Rainfall</div>
+                          <strong style="font-size: 0.95rem; color: #1B4332;">12 mm</strong>
+                        </div>
+                      </div>
+                      <div class="phone-card" style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="color: #52796F; font-weight: 600;">Wind Speed</span>
+                        <strong style="color: #1B4332;">14 km/h NW</strong>
+                      </div>
+                      <div class="phone-card" style="margin-top: auto;">
+                        <div style="font-weight: 700; color: #1B4332; margin-bottom: 6px;">3-Day Forecast</div>
+                        <div style="display: grid; gap: 4px; font-size: 0.68rem; color: #52796F;">
+                          <div style="display: flex; justify-content: space-between;"><span>Tomorrow</span><strong>27&deg;C &bull; Clear</strong></div>
+                          <div style="display: flex; justify-content: space-between;"><span>Friday</span><strong>26&deg;C &bull; Showers</strong></div>
+                          <div style="display: flex; justify-content: space-between;"><span>Saturday</span><strong>29&deg;C &bull; Sunny</strong></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/case-study-presentation.jpg"
+                data-lightbox-alt="Smart Irrigation Management App high-resolution UI/UX case study presentation board"
+                data-lightbox-title="Full Presentation Board — Smart Irrigation Management App"
+                data-lightbox-caption="High-resolution composition showing all five smartphone screens and agricultural technology theme."
+              >
+                <img
+                  src="../images/smart-irrigation/case-study-presentation.jpg"
+                  alt="High-resolution Smart Irrigation Management App portfolio presentation board"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                High-Resolution Presentation Board (click to inspect full screen).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 13. Interactive Prototype -->
+          <article class="case-section-card" id="prototype">
+            <span class="case-step-num">13 / Interactive Prototype</span>
+            <h2>Interactive Prototype</h2>
+            <p>
+              Connected key screens in Figma to walk through checking daily field status, inspecting water reserves, adjusting an irrigation schedule, and reviewing rain alerts.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Figma Prototype Link</span>
+              <p>
+                Paste your public Figma prototype embed or share link here once finalized so recruiters can click through the interactive prototype directly.
+              </p>
+            </div>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/prototype-final.svg"
+                data-lightbox-alt="Smart Irrigation Prototype Flow and Final Mockup Placeholder"
+                data-lightbox-title="Prototype Flow &amp; Final Mockup — Smart Irrigation"
+                data-lightbox-caption="Replace images/smart-irrigation/prototype-final.svg with your Figma prototype noodles and final device mockups."
+              >
+                <img
+                  src="../images/smart-irrigation/prototype-final.svg"
+                  alt="Interactive prototype flow and final device mockup placeholder for Smart Irrigation"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Interactive Prototype Flow &amp; Final Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 14. Final Design -->
+          <article class="case-section-card" id="final-design">
+            <span class="case-step-num">14 / Final Design</span>
+            <h2>Final Design</h2>
+            <p>
+              The final concept pairs an analytical desktop dashboard for planning and weekly water tracking with a focused mobile control experience designed for fast status checks in the field.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Final Polish Notes</span>
+              <p>
+                Add screenshots of your final polished Figma device frames and highlight typography choices, icon accessibility, and visual hierarchy refinements here.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/smart-irrigation/final-mockup.svg"
+                data-lightbox-alt="Smart Irrigation Final Device Mockups Placeholder"
+                data-lightbox-title="Final Design Mockups — Smart Irrigation"
+                data-lightbox-caption="Replace images/smart-irrigation/final-mockup.svg with your final rendered device mockups."
+              >
+                <img
+                  src="../images/smart-irrigation/final-mockup.svg"
+                  alt="Final desktop and mobile device mockups placeholder for Smart Irrigation Management App"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Final Responsive Device Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- 15. Challenges and Learnings -->
+          <article class="case-section-card" id="challenges">
+            <span class="case-step-num">15 / Challenges and Learnings</span>
+            <h2>Challenges and Learnings</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Honest Reflections</span>
+              <p>
+                Reflect honestly on what you learned while designing this concept (for example: balancing data visualization richness with farmer-friendly simplicity, designing accessible contrast for bright daylight viewing, or structuring responsive components in Figma). Avoid claiming unverified user testing metrics unless you actually ran tests.
+              </p>
+            </div>
+          </article>
+
+          <!-- Next / Prev Case Study Navigation -->
+          <nav class="case-next-nav" aria-label="Case Study Navigation">
+            <a href="../index.html#projects" class="case-nav-card">
+              <span class="case-nav-label">&larr; Portfolio Overview</span>
+              <span class="case-nav-title">All UI/UX Projects</span>
+            </a>
+            <a href="food-delivery.html" class="case-nav-card">
+              <span class="case-nav-label">Next Case Study &rarr;</span>
+              <span class="case-nav-title">Food Delivery Mobile App</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-credit">Designed &amp; Created by J Sanjay.</p>
+        <p class="footer-role">Aspiring UI/UX Designer • Kuppam, Andhra Pradesh, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:chintusanjay23@gmail.com" class="footer-icon-link" aria-label="Email J Sanjay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/sanjay-jayakumar-8484802bb" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/sanjay-2305" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 J Sanjay. All rights reserved.</span>
+        <span>Smart Irrigation Management App — Case Study</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="lightbox-title">Image Preview</h3>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Close modal">&times;</button>
+      </div>
+      <img src="" alt="" id="lightbox-image" class="lightbox-img" />
+      <p id="lightbox-caption" style="margin-top: 12px; color: var(--muted); font-size: 0.92rem;"></p>
+    </div>
+  </div>
+
+  <!-- Resume Placeholder Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <h3 id="resume-modal-title">Resume PDF Placeholder</h3>
+        <button type="button" class="modal-close" id="resume-close" aria-label="Close modal">&times;</button>
+      </div>
+      <p style="color: var(--muted);">
+        No PDF resume has been attached yet. Place your PDF at <code>assets/J-Sanjay-Resume.pdf</code> and update <code>SITE_CONFIG.resumePdfUrl</code> inside <code>script.js</code>.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;">
+        <a href="../index.html#contact" class="btn btn--primary btn--sm">Go to Contact</a>
+        <a href="mailto:chintusanjay23@gmail.com?subject=Resume%20Request%20-%20J%20Sanjay" class="btn btn--secondary btn--sm">Email Directly</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

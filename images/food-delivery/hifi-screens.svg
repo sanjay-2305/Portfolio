@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="24" fill="#FFF3E6"/>
+  <rect x="34" y="26" width="320" height="30" rx="15" fill="#FF6B35"/>
+  <text x="194" y="46" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">HIGH-FIDELITY CONCEPT SCREENS (REPLACEABLE)</text>
+
+  <!-- Screen 1 -->
+  <rect x="44" y="78" width="204" height="432" rx="28" fill="#25232C"/>
+  <rect x="52" y="86" width="188" height="416" rx="22" fill="#FFFFFF"/>
+  <rect x="66" y="108" width="160" height="92" rx="16" fill="#FF6B35"/>
+  <text x="146" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="17" font-weight="700">CraveDrop</text>
+  <rect x="66" y="220" width="160" height="36" rx="10" fill="#FFF6ED"/>
+  <rect x="66" y="268" width="160" height="36" rx="10" fill="#FFF6ED"/>
+  <rect x="66" y="324" width="160" height="42" rx="21" fill="#FF6B35"/>
+  <text x="146" y="350" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Get Started</text>
+  <text x="146" y="484" text-anchor="middle" fill="#8C513A" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">01. Login &amp; Sign Up</text>
+
+  <!-- Screen 2 -->
+  <rect x="268" y="78" width="204" height="432" rx="28" fill="#25232C"/>
+  <rect x="276" y="86" width="188" height="416" rx="22" fill="#FFFFFF"/>
+  <text x="292" y="122" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Restaurants</text>
+  <rect x="290" y="138" width="160" height="32" rx="16" fill="#FFF6ED"/>
+  <rect x="290" y="184" width="160" height="106" rx="14" fill="#FFE4CC"/>
+  <circle cx="370" cy="232" r="24" fill="#FF6B35"/>
+  <rect x="290" y="304" width="160" height="96" rx="14" fill="#FFF9F2" stroke="#F4DFC8"/>
+  <text x="306" y="334" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Bistro Kitchen</text>
+  <text x="306" y="354" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10">Fresh Bowls • 25 min</text>
+  <text x="370" y="484" text-anchor="middle" fill="#8C513A" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">02. Home Discovery</text>
+
+  <!-- Screen 3 -->
+  <rect x="492" y="78" width="204" height="432" rx="28" fill="#25232C"/>
+  <rect x="500" y="86" width="188" height="416" rx="22" fill="#FFFFFF"/>
+  <rect x="514" y="106" width="160" height="128" rx="16" fill="#FFE0C2"/>
+  <circle cx="594" cy="170" r="32" fill="#FF805D"/>
+  <text x="516" y="260" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Signature Platter</text>
+  <text x="516" y="282" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10.5">Customizable add-ons</text>
+  <rect x="514" y="304" width="160" height="44" rx="10" fill="#FFF9F2"/>
+  <rect x="514" y="366" width="160" height="44" rx="22" fill="#FF6B35"/>
+  <text x="594" y="393" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Add to Order</text>
+  <text x="594" y="484" text-anchor="middle" fill="#8C513A" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">03. Food Selection</text>
+
+  <!-- Screen 4 -->
+  <rect x="716" y="78" width="204" height="432" rx="28" fill="#25232C"/>
+  <rect x="724" y="86" width="188" height="416" rx="22" fill="#FFFFFF"/>
+  <text x="742" y="122" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Order Tracking</text>
+  <rect x="738" y="140" width="160" height="128" rx="16" fill="#FFF4E8"/>
+  <path d="M760 240 C786 198, 830 218, 870 172" stroke="#FF6B35" stroke-width="4" stroke-dasharray="6 4"/>
+  <rect x="738" y="284" width="160" height="118" rx="14" fill="#FFFDF9" stroke="#F4DFC8"/>
+  <text x="754" y="314" fill="#FF6B35" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">STEP 3 OF 4</text>
+  <text x="754" y="338" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">Rider En Route</text>
+  <text x="754" y="364" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10.5">Live ETA &amp; Status</text>
+  <text x="818" y="484" text-anchor="middle" fill="#8C513A" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">04. Delivery Status</text>
+</svg>

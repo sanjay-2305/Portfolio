@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Website — Case Study | J Sanjay</title>
+  <meta
+    name="description"
+    content="UI/UX Design Case Study for E-Commerce Website by J Sanjay: responsive storefront, product browsing, product details, shopping cart, and checkout interface."
+  />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html#home" class="brand-logo" aria-label="Back to J Sanjay Portfolio Home">
+        SANJAY<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../index.html#home" class="nav-link">Home</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+        <a href="../index.html#experience" class="nav-link">Experience</a>
+        <a href="../index.html#skills" class="nav-link">Skills</a>
+        <a href="../index.html#projects" class="nav-link is-active">Projects</a>
+        <a href="../index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--sm" data-resume-trigger>
+          Download Resume
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="../index.html#home" class="nav-link">Home</a>
+    <a href="../index.html#about" class="nav-link">About</a>
+    <a href="../index.html#experience" class="nav-link">Experience</a>
+    <a href="../index.html#skills" class="nav-link">Skills</a>
+    <a href="../index.html#projects" class="nav-link">Projects</a>
+    <a href="../index.html#contact" class="nav-link">Contact</a>
+    <button type="button" class="btn btn--primary" data-resume-trigger>Download Resume</button>
+  </div>
+
+  <main id="main-content">
+    <section class="case-hero case-hero--ecom">
+      <div class="container">
+        <a href="../index.html#projects" class="case-breadcrumb">
+          &larr; Back to All Projects
+        </a>
+
+        <div class="project-badges" style="margin-bottom: 16px;">
+          <span class="project-category-pill project-category-pill--ecom">
+            Website Design | UI/UX Design
+          </span>
+          <span class="concept-status-pill">Design Concept • Editable Case Study</span>
+        </div>
+
+        <h1 class="case-hero-title">E-Commerce Website</h1>
+        <p class="case-hero-summary">
+          A minimal, modern responsive e-commerce website concept focused on clean navigation, effortless product discovery, structured product detail layouts, and a friction-free shopping cart and checkout flow across desktop and mobile.
+        </p>
+
+        <div class="case-meta-strip">
+          <div class="case-meta-card">
+            <span class="case-meta-label">Project Type</span>
+            <span class="case-meta-value">Responsive Web UI Concept</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Role</span>
+            <span class="case-meta-value">UI/UX Designer (J Sanjay)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Tools</span>
+            <span class="case-meta-value">Figma (Desktop &amp; Mobile)</span>
+          </div>
+          <div class="case-meta-card">
+            <span class="case-meta-label">Platforms</span>
+            <span class="case-meta-value">Responsive Web (Desktop + Mobile)</span>
+          </div>
+        </div>
+
+        <div class="case-cover-frame">
+          <button
+            type="button"
+            class="case-figure-btn"
+            style="border: none; border-radius: 0;"
+            data-lightbox
+            data-lightbox-src="../images/ecommerce/case-study-presentation.jpg"
+            data-lightbox-alt="E-commerce Website 5-screen desktop and laptop UI/UX portfolio case study presentation"
+            data-lightbox-title="E-commerce Website — Case Study Presentation"
+            data-lightbox-caption="High-resolution minimal portfolio presentation featuring Homepage, Product Browsing, Product Details, Shopping Cart, and Checkout Interface."
+          >
+            <img
+              src="../images/ecommerce/case-study-presentation.jpg"
+              alt="E-commerce Website 5-screen desktop and laptop UI/UX portfolio presentation"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container case-layout">
+        <aside class="case-toc" aria-label="Case Study Sections">
+          <h2 class="case-toc-title">Case Study Contents</h2>
+          <nav class="case-toc-list">
+            <a href="#overview" class="case-toc-link is-active">01. Project Overview</a>
+            <a href="#background" class="case-toc-link">02. Project Background</a>
+            <a href="#problem" class="case-toc-link">03. Problem Statement</a>
+            <a href="#goals" class="case-toc-link">04. Project Goals</a>
+            <a href="#audience" class="case-toc-link">05. Target Audience</a>
+            <a href="#research" class="case-toc-link">06. User Research</a>
+            <a href="#persona" class="case-toc-link">07. User Persona</a>
+            <a href="#journey" class="case-toc-link">08. User Journey Mapping</a>
+            <a href="#ia" class="case-toc-link">09. Information Architecture</a>
+            <a href="#wireframes" class="case-toc-link">10. Low-Fidelity Wireframes</a>
+            <a href="#process" class="case-toc-link">11. Design Process</a>
+            <a href="#hifi" class="case-toc-link">12. High-Fidelity UI Screens</a>
+            <a href="#prototype" class="case-toc-link">13. Interactive Prototype</a>
+            <a href="#final-design" class="case-toc-link">14. Final Design</a>
+            <a href="#challenges" class="case-toc-link">15. Challenges &amp; Learnings</a>
+          </nav>
+        </aside>
+
+        <div class="case-body">
+          <article class="case-section-card" id="overview">
+            <span class="case-step-num">01 / Project Overview</span>
+            <h2>Project Overview</h2>
+            <p>
+              This responsive web concept demonstrates how minimal visual hierarchy, search-forward navigation, and clearly structured cart/checkout views create a calm and trustworthy online shopping experience.
+            </p>
+            <ul class="case-bullet-list">
+              <li><strong>Core Views:</strong> Modern Homepage, Category Browsing &amp; Search, Detailed Product Pages, Interactive Cart &amp; Checkout Interface.</li>
+              <li><strong>Aesthetic Direction:</strong> Minimal editorial spacing, crisp product photography slots, pricing placeholders, and responsive desktop/mobile alignment.</li>
+              <li><strong>Project Status:</strong> Independent UI/UX design concept (non-client work).</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="background">
+            <span class="case-step-num">02 / Project Background</span>
+            <h2>Project Background</h2>
+            <p>
+              Online shoppers often abandon sites when category browsing feels crowded, product descriptions lack hierarchy, or checkout forms appear long and intimidating. This concept explores a clean modern shopping interface designed to keep navigation and purchasing steps clear.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Add brief background notes explaining the storefront niche you chose in Figma (e.g., lifestyle essentials, apparel, electronics) and your responsive design focus.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="problem">
+            <span class="case-step-num">03 / Problem Statement</span>
+            <h2>Problem Statement</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Write your exact problem statement here—for example: "[Online shoppers switching between mobile and desktop] need clear search, readable product comparisons, and a transparent step-by-step checkout because cluttered retail sites cause decision fatigue."
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="goals">
+            <span class="case-step-num">04 / Project Goals</span>
+            <h2>Project Goals</h2>
+            <ul class="case-bullet-list">
+              <li>Design a clean storefront homepage with clear hero focus and category shortcuts.</li>
+              <li>Make product search, filtering, and category browsing intuitive across screen sizes.</li>
+              <li>Structure detailed product pages with imagery, clear descriptions, and pricing placeholders.</li>
+              <li>Create an easy-to-edit shopping cart and streamlined checkout interface.</li>
+              <li>Maintain responsive consistency between desktop web and mobile viewports.</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="audience">
+            <span class="case-step-num">05 / Target Audience</span>
+            <h2>Target Audience</h2>
+            <p>
+              Everyday online shoppers browsing across desktop laptops and mobile smartphones who appreciate clean product cards, quick search filtering, and transparent order summaries.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Guidance</span>
+              <p>
+                Customize with the specific buyer segment you defined for your storefront concept.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="research">
+            <span class="case-step-num">06 / User Research</span>
+            <h2>User Research</h2>
+            <p>
+              Use this space to share real usability audits, competitor comparisons, or user interviews you personally carried out—avoiding fabricated conversion percentages or invented metrics.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Research Findings</span>
+              <p>
+                Document your actual observations (for instance, reviewing how leading minimal e-commerce sites handle sticky search bars, product variant selectors, and guest checkout clarity).
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/research-persona.svg"
+                data-lightbox-alt="E-Commerce Research and Shopper Persona Placeholder"
+                data-lightbox-title="Research &amp; Persona Placeholder — E-Commerce Website"
+                data-lightbox-caption="Replace images/ecommerce/research-persona.svg with your FigJam audit and persona export."
+              >
+                <img
+                  src="../images/ecommerce/research-persona.svg"
+                  alt="Editable placeholder for E-Commerce shopper research and persona"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Shopper Heuristic Audit &amp; Persona Board (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="persona">
+            <span class="case-step-num">07 / User Persona</span>
+            <h2>User Persona</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Persona Details</span>
+              <p>
+                <strong>Persona Name:</strong> [Enter Shopper Persona Name] &nbsp;|&nbsp;
+                <strong>Shopping Habit:</strong> [Desktop comparison &amp; Mobile quick checkout] &nbsp;|&nbsp;
+                <strong>Goals:</strong> [Filter products quickly, see clear specs &amp; shipping details] &nbsp;|&nbsp;
+                <strong>Pain Points:</strong> [Hidden fees, confusing cart updates]. Replace the image slot below with your Figma persona card.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/user-persona.svg"
+                data-lightbox-alt="E-Commerce Shopper Persona Card Placeholder"
+                data-lightbox-title="User Persona — E-Commerce Website"
+                data-lightbox-caption="Replace images/ecommerce/user-persona.svg with your exported Figma persona card."
+              >
+                <img
+                  src="../images/ecommerce/user-persona.svg"
+                  alt="Editable user persona placeholder card for E-Commerce Website"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Online Shopper Persona Card (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="journey">
+            <span class="case-step-num">08 / User Journey Mapping</span>
+            <h2>User Journey Mapping</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Journey Stages</span>
+              <p>
+                Outline the shopper journey stages from your Figma board: <strong>Landing &amp; Search</strong> &rarr; <strong>Category Browsing</strong> &rarr; <strong>Product Evaluation</strong> &rarr; <strong>Cart Review</strong> &rarr; <strong>Checkout Completion</strong>.
+              </p>
+            </div>
+          </article>
+
+          <article class="case-section-card" id="ia">
+            <span class="case-step-num">09 / Information Architecture</span>
+            <h2>Information Architecture</h2>
+            <p>
+              Structured around clear top-level storefront navigation—Catalog Categories, Search, Product Detail View, Persistent Cart Drawer, and Multi-Step Checkout—to minimize dead ends.
+            </p>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/wireframe-ia.svg"
+                data-lightbox-alt="E-Commerce Sitemap and Low-Fidelity Wireframes Placeholder"
+                data-lightbox-title="Sitemap &amp; Low-Fidelity Wireframes — E-Commerce"
+                data-lightbox-caption="Replace images/ecommerce/wireframe-ia.svg with your Figma sitemap and wireframes."
+              >
+                <img
+                  src="../images/ecommerce/wireframe-ia.svg"
+                  alt="Information architecture sitemap and desktop/mobile wireframe placeholders for E-Commerce website"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Storefront Sitemap &amp; Low-Fidelity Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="wireframes">
+            <span class="case-step-num">10 / Low-Fidelity Wireframes</span>
+            <h2>Low-Fidelity Wireframes</h2>
+            <p>
+              Desktop grid wireframes and mobile responsive layouts were drafted together to ensure product cards, filters, and checkout summaries scale smoothly without cramped elements.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Wireframe Notes</span>
+              <p>
+                Note any grid layout changes or checkout form simplifications you made while moving from lo-fi wireframes to styled UI components.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/wireframes.svg"
+                data-lightbox-alt="E-Commerce Low-Fidelity Desktop and Mobile Wireframes Placeholder"
+                data-lightbox-title="Low-Fidelity Wireframes — E-Commerce Website"
+                data-lightbox-caption="Replace images/ecommerce/wireframes.svg with your Figma low-fidelity wireframe screens."
+              >
+                <img
+                  src="../images/ecommerce/wireframes.svg"
+                  alt="Low-fidelity wireframes placeholder for E-Commerce desktop and mobile views"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Desktop &amp; Mobile Low-Fidelity Wireframes (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="process">
+            <span class="case-step-num">11 / Design Process</span>
+            <h2>Design Process</h2>
+            <ul class="case-bullet-list">
+              <li><strong>Layout Grid:</strong> Applied a clean 12-column desktop grid and single/two-column mobile card layout.</li>
+              <li><strong>Minimal Aesthetic:</strong> Balanced generous white/cream whitespace with bold typographic hierarchy for pricing and product titles.</li>
+              <li><strong>Cart &amp; Checkout Clarity:</strong> Separated shipping details, payment selection, and order review into calm, scannable cards.</li>
+              <li><strong>Reusable System:</strong> Built consistent product cards, category pills, search inputs, and CTA buttons in Figma.</li>
+            </ul>
+          </article>
+
+          <article class="case-section-card" id="hifi">
+            <span class="case-step-num">12 / High-Fidelity UI Screens</span>
+            <h2>High-Fidelity Web UI Presentation</h2>
+            <p>
+              Five minimal, modern web screens styled in crisp white, deep black, and soft neutral tones across laptop and desktop browser frames—covering storefront discovery, filtering, product details, shopping cart, and checkout.
+            </p>
+
+            <div class="ecom-board" aria-label="E-commerce Website 5-Screen Desktop and Laptop Showcase">
+              <div class="agri-board-header">
+                <div>
+                  <span class="ecom-board-pill">Minimal Web Concept • 5 Core Screens</span>
+                  <h3 style="font-size: 1.35rem; color: #151518;">E-commerce Website</h3>
+                </div>
+                <div class="agri-feature-row">
+                  <span class="ecom-feature-chip">Storefront Homepage</span>
+                  <span class="ecom-feature-chip">Category &amp; Filters</span>
+                  <span class="ecom-feature-chip">Product Details</span>
+                  <span class="ecom-feature-chip">Cart &amp; Checkout</span>
+                </div>
+              </div>
+
+              <div class="ecom-screens-grid">
+                <!-- Screen 1: Homepage inside Laptop Frame -->
+                <div class="ecom-screen-featured">
+                  <span class="ecom-screen-tag">01. Homepage — Laptop Mockup</span>
+                  <div class="laptop-shell">
+                    <div class="laptop-lid">
+                      <div class="browser-window">
+                        <div class="browser-chrome">
+                          <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                          <span class="browser-url">atelier-store.design</span>
+                          <span style="font-size: 0.64rem; color: #595566;">Cart (2)</span>
+                        </div>
+                        <div class="browser-body">
+                          <div class="store-nav">
+                            <strong style="font-family: var(--font-display); letter-spacing: 0.04em;">ATELIER.</strong>
+                            <span style="display: flex; gap: 14px; color: #595566;">
+                              <span>New Arrivals</span><span>Bags</span><span>Home</span><span>Accessories</span>
+                            </span>
+                            <span style="color: #151518; font-weight: 600;">Search</span>
+                          </div>
+                          <div class="store-hero">
+                            <div>
+                              <div style="font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; color: #595566;">ESSENTIAL COLLECTION</div>
+                              <div style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; margin: 4px 0 8px;">Essential Everyday Objects</div>
+                              <span class="store-btn" role="presentation">Shop Collection</span>
+                            </div>
+                            <div class="store-product-thumb" style="height: 88px; background: #FFFFFF;">
+                              <svg width="56" height="56" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                                <rect x="16" y="18" width="32" height="36" rx="8" fill="#151518"/>
+                                <path d="M24 18V14a8 8 0 0 1 16 0v4" stroke="#151518" stroke-width="3"/>
+                                <rect x="23" y="34" width="18" height="12" rx="3" fill="#32323A"/>
+                              </svg>
+                            </div>
+                          </div>
+                          <div class="store-grid-3">
+                            <div class="store-card">
+                              <div class="store-product-thumb" style="height: 54px;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+                              </div>
+                              <div style="font-weight: 700; margin-top: 5px;">Minimal Backpack</div>
+                              <div style="color: #595566;">$148.00</div>
+                            </div>
+                            <div class="store-card">
+                              <div class="store-product-thumb" style="height: 54px;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><path d="M8 10h8l2 5H6l2-5z"/><line x1="12" y1="15" x2="12" y2="20"/><line x1="9" y1="20" x2="15" y2="20"/></svg>
+                              </div>
+                              <div style="font-weight: 700; margin-top: 5px;">Ceramic Desk Lamp</div>
+                              <div style="color: #595566;">$85.00</div>
+                            </div>
+                            <div class="store-card">
+                              <div class="store-product-thumb" style="height: 54px;">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="6"/><polyline points="12 9 12 12 14 13"/></svg>
+                              </div>
+                              <div style="font-weight: 700; margin-top: 5px;">Steel Chrono Watch</div>
+                              <div style="color: #595566;">$120.00</div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="laptop-base" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <!-- Screen 2: Product Browsing & Filters -->
+                <div>
+                  <span class="ecom-screen-tag">02. Product Browsing &amp; Filters</span>
+                  <div class="browser-window">
+                    <div class="browser-chrome">
+                      <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                      <span class="browser-url">atelier-store.design/shop</span>
+                      <span style="font-size: 0.62rem; color: #595566;">16 items</span>
+                    </div>
+                    <div class="browser-body">
+                      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+                        <button type="button" class="store-chip is-active" data-ecom-filter>All</button>
+                        <button type="button" class="store-chip" data-ecom-filter>Bags</button>
+                        <button type="button" class="store-chip" data-ecom-filter>Lighting</button>
+                        <button type="button" class="store-chip" data-ecom-filter>Watches</button>
+                      </div>
+                      <div class="store-grid-3">
+                        <div class="store-card">
+                          <div class="store-product-thumb">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><rect x="5" y="7" width="14" height="13" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+                          </div>
+                          <div style="font-weight: 700; margin-top: 5px;">Daypack</div>
+                          <div style="color: #595566;">$148</div>
+                        </div>
+                        <div class="store-card">
+                          <div class="store-product-thumb">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><path d="M8 10h8l2 5H6l2-5z"/><line x1="12" y1="15" x2="12" y2="20"/></svg>
+                          </div>
+                          <div style="font-weight: 700; margin-top: 5px;">Studio Lamp</div>
+                          <div style="color: #595566;">$85</div>
+                        </div>
+                        <div class="store-card">
+                          <div class="store-product-thumb">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#151518" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="6"/><polyline points="12 9 12 12 14 13"/></svg>
+                          </div>
+                          <div style="font-weight: 700; margin-top: 5px;">Minimal Watch</div>
+                          <div style="color: #595566;">$120</div>
+                        </div>
+                      </div>
+                      <div style="font-size: 0.66rem; color: #595566; display: flex; justify-content: space-between;">
+                        <span>Filters: Neutral Tones &bull; In Stock</span>
+                        <strong>Sort: Featured</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 3: Product Details -->
+                <div>
+                  <span class="ecom-screen-tag">03. Product Details Page</span>
+                  <div class="browser-window">
+                    <div class="browser-chrome">
+                      <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                      <span class="browser-url">atelier-store.design/backpack</span>
+                      <span style="font-size: 0.62rem; color: #595566;">In Stock</span>
+                    </div>
+                    <div class="browser-body">
+                      <div class="store-grid-2">
+                        <div class="store-product-thumb" style="height: 126px;">
+                          <svg width="56" height="56" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                            <rect x="16" y="18" width="32" height="36" rx="8" fill="#151518"/>
+                            <path d="M24 18V14a8 8 0 0 1 16 0v4" stroke="#151518" stroke-width="3"/>
+                            <rect x="23" y="34" width="18" height="12" rx="3" fill="#32323A"/>
+                          </svg>
+                        </div>
+                        <div style="display: grid; gap: 7px;">
+                          <div>
+                            <div style="font-weight: 700; font-size: 0.85rem;">Minimal Leather Backpack</div>
+                            <strong style="font-size: 0.9rem;">$148.00</strong>
+                          </div>
+                          <div style="font-size: 0.66rem; color: #595566;">Structured matte silhouette with padded laptop sleeve.</div>
+                          <div style="display: flex; gap: 5px;">
+                            <button type="button" class="store-chip is-active" data-ecom-size>16L</button>
+                            <button type="button" class="store-chip" data-ecom-size>20L</button>
+                            <button type="button" class="store-chip" data-ecom-size>Black</button>
+                          </div>
+                          <button type="button" class="store-btn" id="ecom-add-btn">Add to Cart</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Shopping Cart -->
+                <div>
+                  <span class="ecom-screen-tag">04. Shopping Cart &amp; Summary</span>
+                  <div class="browser-window">
+                    <div class="browser-chrome">
+                      <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                      <span class="browser-url">atelier-store.design/cart</span>
+                      <span style="font-size: 0.62rem; color: #595566;">2 Items</span>
+                    </div>
+                    <div class="browser-body">
+                      <div class="store-grid-2">
+                        <div style="display: grid; gap: 8px;">
+                          <div class="store-card" style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                              <div style="font-weight: 700;">Leather Backpack</div>
+                              <div style="font-size: 0.64rem; color: #595566;">$148.00</div>
+                            </div>
+                            <div class="food-qty-bar" style="background: #F4F3EF;">
+                              <button type="button" class="food-qty-btn" data-ecom-qty="-1" aria-label="Decrease cart quantity">-</button>
+                              <span id="ecom-cart-qty">1</span>
+                              <button type="button" class="food-qty-btn" data-ecom-qty="1" aria-label="Increase cart quantity">+</button>
+                            </div>
+                          </div>
+                          <div class="store-card" style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                              <div style="font-weight: 700;">Ceramic Desk Lamp</div>
+                              <div style="font-size: 0.64rem; color: #595566;">$85.00 &bull; Qty 1</div>
+                            </div>
+                            <span class="store-chip">Saved</span>
+                          </div>
+                        </div>
+                        <div class="store-card" style="background: #F5F4F1; display: grid; gap: 6px;">
+                          <div style="font-weight: 700;">Order Summary</div>
+                          <div style="display: flex; justify-content: space-between; font-size: 0.66rem; color: #595566;">
+                            <span>Shipping</span><span>Free</span>
+                          </div>
+                          <div style="display: flex; justify-content: space-between; font-size: 0.78rem;">
+                            <strong>Total</strong><strong id="ecom-cart-subtotal">$233.00</strong>
+                          </div>
+                          <span class="store-btn" role="presentation">Proceed to Checkout</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 5: Checkout Interface -->
+                <div>
+                  <span class="ecom-screen-tag">05. Checkout Interface</span>
+                  <div class="browser-window">
+                    <div class="browser-chrome">
+                      <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                      <span class="browser-url">atelier-store.design/checkout</span>
+                      <span style="font-size: 0.62rem; color: #595566;">Secure</span>
+                    </div>
+                    <div class="browser-body">
+                      <div class="store-grid-2">
+                        <div class="store-card" style="display: grid; gap: 6px;">
+                          <div style="font-weight: 700;">Delivery &amp; Payment</div>
+                          <div class="phone-input-mock" style="background: #FAF9F6;">J Sanjay &bull; Kuppam, AP</div>
+                          <button type="button" class="store-pay-option is-active" data-ecom-pay>
+                            <span>Credit / Debit Card</span><span>Selected</span>
+                          </button>
+                          <button type="button" class="store-pay-option" data-ecom-pay>
+                            <span>UPI / Instant Pay</span><span>Select</span>
+                          </button>
+                        </div>
+                        <div class="store-card" style="background: #F5F4F1; display: grid; gap: 6px;">
+                          <div style="font-weight: 700;">Final Summary</div>
+                          <div style="font-size: 0.66rem; color: #595566;">2 items &bull; Standard Free Delivery</div>
+                          <div style="display: flex; justify-content: space-between;">
+                            <span>Amount Due</span><strong>$233.00</strong>
+                          </div>
+                          <span class="store-btn" role="presentation">Place Order</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/case-study-presentation.jpg"
+                data-lightbox-alt="E-commerce Website high-resolution UI/UX presentation board"
+                data-lightbox-title="Full Presentation Board — E-commerce Website"
+                data-lightbox-caption="High-resolution portfolio presentation featuring laptop and desktop mockups in white, black, and soft neutral tones."
+              >
+                <img
+                  src="../images/ecommerce/case-study-presentation.jpg"
+                  alt="High-resolution E-commerce Website portfolio presentation board"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                High-Resolution Presentation Board (click to inspect full screen).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="prototype">
+            <span class="case-step-num">13 / Interactive Prototype</span>
+            <h2>Interactive Prototype</h2>
+            <p>
+              Interactive prototype flows connect category browsing, product detail selection, cart quantity updates, and mobile/desktop checkout confirmation.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Figma Prototype Link</span>
+              <p>
+                Add your Figma interactive prototype link or embed code here once published.
+              </p>
+            </div>
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/prototype-final.svg"
+                data-lightbox-alt="E-Commerce Prototype Flow and Final Responsive Mockup Placeholder"
+                data-lightbox-title="Prototype Flow &amp; Final Mockup — E-Commerce Website"
+                data-lightbox-caption="Replace images/ecommerce/prototype-final.svg with your Figma prototype connections and final responsive shots."
+              >
+                <img
+                  src="../images/ecommerce/prototype-final.svg"
+                  alt="Interactive prototype flow and final responsive mockup placeholder for E-Commerce website"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Interactive Prototype Flow &amp; Responsive Final Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="final-design">
+            <span class="case-step-num">14 / Final Design</span>
+            <h2>Final Design</h2>
+            <p>
+              The finished design concept provides a cohesive, minimal online shopping experience across desktop and mobile viewports—combining clean search, clear product details, and a straightforward checkout flow.
+            </p>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Final Polish Notes</span>
+              <p>
+                Insert your final desktop and mobile Figma mockups and mention typography, spacing, and component token decisions here.
+              </p>
+            </div>
+
+            <figure class="case-figure">
+              <button
+                type="button"
+                class="case-figure-btn"
+                data-lightbox
+                data-lightbox-src="../images/ecommerce/final-mockup.svg"
+                data-lightbox-alt="E-Commerce Final Desktop and Mobile Mockups Placeholder"
+                data-lightbox-title="Final Design Mockups — E-Commerce Website"
+                data-lightbox-caption="Replace images/ecommerce/final-mockup.svg with your final rendered desktop and mobile mockups."
+              >
+                <img
+                  src="../images/ecommerce/final-mockup.svg"
+                  alt="Final desktop and mobile device mockups placeholder for E-Commerce Website"
+                  loading="lazy"
+                />
+              </button>
+              <figcaption class="case-figure-caption">
+                Large Image Placeholder: Final Desktop &amp; Mobile Mockups (click to enlarge).
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="case-section-card" id="challenges">
+            <span class="case-step-num">15 / Challenges and Learnings</span>
+            <h2>Challenges and Learnings</h2>
+            <div class="editable-placeholder">
+              <span class="editable-tag">Editable Placeholder • Honest Reflections</span>
+              <p>
+                Share your honest learnings from designing this e-commerce interface—such as translating multi-column desktop product grids into compact mobile views, keeping checkout forms unintimidating, and organizing Figma component variants cleanly.
+              </p>
+            </div>
+          </article>
+
+          <nav class="case-next-nav" aria-label="Case Study Navigation">
+            <a href="food-delivery.html" class="case-nav-card">
+              <span class="case-nav-label">&larr; Previous Case Study</span>
+              <span class="case-nav-title">Food Delivery Mobile App</span>
+            </a>
+            <a href="smart-irrigation.html" class="case-nav-card">
+              <span class="case-nav-label">Next Case Study &rarr;</span>
+              <span class="case-nav-title">Smart Irrigation Management App</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-credit">Designed &amp; Created by J Sanjay.</p>
+        <p class="footer-role">Aspiring UI/UX Designer • Kuppam, Andhra Pradesh, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:chintusanjay23@gmail.com" class="footer-icon-link" aria-label="Email J Sanjay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/sanjay-jayakumar-8484802bb" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/sanjay-2305" target="_blank" rel="noopener noreferrer" class="footer-icon-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 J Sanjay. All rights reserved.</span>
+        <span>E-Commerce Website — Case Study</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="lightbox-title">Image Preview</h3>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Close modal">&times;</button>
+      </div>
+      <img src="" alt="" id="lightbox-image" class="lightbox-img" />
+      <p id="lightbox-caption" style="margin-top: 12px; color: var(--muted); font-size: 0.92rem;"></p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-dialog--narrow">
+      <div class="modal-header">
+        <h3 id="resume-modal-title">Resume PDF Placeholder</h3>
+        <button type="button" class="modal-close" id="resume-close" aria-label="Close modal">&times;</button>
+      </div>
+      <p style="color: var(--muted);">
+        No PDF resume has been attached yet. Place your PDF at <code>assets/J-Sanjay-Resume.pdf</code> and update <code>SITE_CONFIG.resumePdfUrl</code> inside <code>script.js</code>.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px;">
+        <a href="../index.html#contact" class="btn btn--primary btn--sm">Go to Contact</a>
+        <a href="mailto:chintusanjay23@gmail.com?subject=Resume%20Request%20-%20J%20Sanjay" class="btn btn--secondary btn--sm">Email Directly</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>

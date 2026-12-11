@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" fill="none">
+  <rect width="960" height="500" rx="24" fill="#25232C"/>
+  <circle cx="830" cy="400" r="140" fill="#7655E8" opacity="0.24"/>
+  <circle cx="140" cy="95" r="120" fill="#FF805D" opacity="0.16"/>
+  <rect x="38" y="28" width="335" height="30" rx="15" fill="#EEE8FF"/>
+  <text x="205" y="48" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">INTERACTIVE PROTOTYPE &amp; FINAL MOCKUP</text>
+
+  <rect x="64" y="98" width="274" height="292" rx="20" fill="#FFFFFF"/>
+  <text x="201" y="136" text-anchor="middle" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">1. Browse &amp; Filter</text>
+  <rect x="88" y="158" width="226" height="84" rx="12" fill="#EEE8FF"/>
+  <rect x="88" y="256" width="106" height="106" rx="12" fill="#F7F4EF"/>
+  <rect x="208" y="256" width="106" height="106" rx="12" fill="#FFE8E0"/>
+
+  <path d="M338 244 L398 244" stroke="#FFD66B" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="398" cy="244" r="6" fill="#FFD66B"/>
+
+  <rect x="398" y="98" width="220" height="292" rx="20" fill="#FFFFFF"/>
+  <text x="508" y="136" text-anchor="middle" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">2. Product &amp; Cart</text>
+  <rect x="420" y="158" width="176" height="114" rx="12" fill="#F7F4EF"/>
+  <rect x="420" y="288" width="176" height="34" rx="17" fill="#7655E8"/>
+  <rect x="420" y="334" width="176" height="34" rx="17" fill="#25232C"/>
+
+  <path d="M618 244 L678 244" stroke="#FFD66B" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="678" cy="244" r="6" fill="#FFD66B"/>
+
+  <rect x="678" y="98" width="218" height="292" rx="20" fill="#F7F4EF"/>
+  <text x="787" y="136" text-anchor="middle" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="14" font-weight="700">3. Mobile Checkout</text>
+  <rect x="700" y="158" width="174" height="60" rx="12" fill="#FFFFFF"/>
+  <rect x="700" y="232" width="174" height="60" rx="12" fill="#FFFFFF"/>
+  <rect x="700" y="308" width="174" height="44" rx="22" fill="#7655E8"/>
+
+  <text x="480" y="446" text-anchor="middle" fill="#EEE8FF" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="600">Replace with your Figma Prototype Flows &amp; Final Responsive Desktop/Mobile Shots</text>
+</svg>

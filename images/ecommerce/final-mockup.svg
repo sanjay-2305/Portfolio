@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <rect width="960" height="520" rx="24" fill="#F7F4EF"/>
+  <circle cx="840" cy="110" r="140" fill="#EEE8FF" opacity="0.8"/>
+  <rect x="36" y="28" width="280" height="32" rx="16" fill="#7655E8"/>
+  <text x="176" y="49" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">FINAL DEVICE MOCKUPS SLOT</text>
+
+  <!-- Desktop Laptop Frame -->
+  <rect x="52" y="86" width="560" height="362" rx="22" fill="#25232C"/>
+  <rect x="66" y="100" width="532" height="334" rx="14" fill="#FFFFFF"/>
+  <rect x="82" y="118" width="500" height="94" rx="14" fill="#25232C"/>
+  <text x="108" y="160" fill="#FFFFFF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="20" font-weight="700">Minimal E-Commerce Desktop</text>
+  <text x="108" y="186" fill="#FFD66B" font-family="Inter, system-ui, sans-serif" font-size="12">Clean Navigation • Search • Product Grid</text>
+  <rect x="82" y="228" width="156" height="184" rx="14" fill="#F7F4EF"/>
+  <rect x="254" y="228" width="156" height="184" rx="14" fill="#EEE8FF"/>
+  <rect x="426" y="228" width="156" height="184" rx="14" fill="#FFE8E0"/>
+
+  <!-- Mobile Responsive Cart/Checkout Frame -->
+  <rect x="646" y="86" width="262" height="362" rx="34" fill="#25232C"/>
+  <rect x="660" y="100" width="234" height="334" rx="24" fill="#FFFFFF"/>
+  <text x="777" y="136" text-anchor="middle" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Mobile Checkout</text>
+  <rect x="678" y="156" width="198" height="72" rx="12" fill="#F7F4EF"/>
+  <rect x="678" y="240" width="198" height="72" rx="12" fill="#EEE8FF"/>
+  <rect x="678" y="330" width="198" height="44" rx="22" fill="#7655E8"/>
+  <rect x="678" y="384" width="198" height="28" rx="12" fill="#F7F4EF"/>
+
+  <text x="480" y="486" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Replace images/ecommerce/final-mockup.svg with your final rendered desktop &amp; mobile mockups</text>
+</svg>

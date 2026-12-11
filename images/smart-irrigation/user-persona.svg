@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <rect width="960" height="520" rx="24" fill="#E8F5EC"/>
+  <rect x="36" y="36" width="888" height="448" rx="22" fill="#FFFFFF" stroke="#40916C" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <rect x="64" y="64" width="220" height="32" rx="16" fill="#1B4332"/>
+  <text x="174" y="85" text-anchor="middle" fill="#D8F3DC" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">USER PERSONA PLACEHOLDER</text>
+
+  <!-- Left column: Avatar & Identity -->
+  <rect x="64" y="120" width="270" height="332" rx="18" fill="#F4FBF6"/>
+  <circle cx="199" cy="212" r="54" fill="#D8F3DC" stroke="#2D6A4F" stroke-width="2.5"/>
+  <path d="M138 308C138 274 165 252 199 252C233 252 260 274 260 308" stroke="#2D6A4F" stroke-width="2.5" fill="#E9F7EE"/>
+  <text x="199" y="348" text-anchor="middle" fill="#1B4332" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="20" font-weight="700">[Farmer Persona Name]</text>
+  <text x="199" y="374" text-anchor="middle" fill="#52796F" font-family="Inter, system-ui, sans-serif" font-size="13">Age • Region • Farm Size</text>
+  <rect x="98" y="396" width="202" height="34" rx="17" fill="#FFFFFF" stroke="#B7E4C7"/>
+  <text x="199" y="418" text-anchor="middle" fill="#2D6A4F" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Replace in Figma Persona Slot</text>
+
+  <!-- Right column: Bio, Goals, Pain Points -->
+  <rect x="360" y="120" width="532" height="96" rx="16" fill="#F9FCFA" stroke="#D8F3DC"/>
+  <text x="384" y="150" fill="#1B4332" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Background &amp; Daily Routine</text>
+  <text x="384" y="176" fill="#52796F" font-family="Inter, system-ui, sans-serif" font-size="12.5">Editable placeholder: Describe how this farmer monitors water supply &amp; schedules daily field irrigation.</text>
+
+  <rect x="360" y="232" width="256" height="140" rx="16" fill="#E9F7EE"/>
+  <text x="384" y="264" fill="#1B4332" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Core Goals</text>
+  <text x="384" y="294" fill="#2D6A4F" font-family="Inter, system-ui, sans-serif" font-size="12">• Quick soil &amp; tank status check</text>
+  <text x="384" y="320" fill="#2D6A4F" font-family="Inter, system-ui, sans-serif" font-size="12">• Reliable weather-aware timers</text>
+  <text x="384" y="346" fill="#2D6A4F" font-family="Inter, system-ui, sans-serif" font-size="12">• Simple one-tap pump control</text>
+
+  <rect x="636" y="232" width="256" height="140" rx="16" fill="#FFF7F5" stroke="#FF805D" stroke-opacity="0.35"/>
+  <text x="660" y="264" fill="#A8371B" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Pain Points</text>
+  <text x="660" y="294" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="12">• Overly technical dashboards</text>
+  <text x="660" y="320" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="12">• Small text outdoors</text>
+  <text x="660" y="346" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="12">• Add verified user notes</text>
+
+  <rect x="360" y="388" width="532" height="64" rx="14" fill="#FFF9E6"/>
+  <text x="626" y="425" text-anchor="middle" fill="#705200" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Replace images/smart-irrigation/user-persona.svg with your Figma Persona export</text>
+</svg>

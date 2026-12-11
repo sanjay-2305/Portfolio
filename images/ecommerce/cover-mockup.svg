@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="ecBg" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEE8FF"/>
+      <stop offset="60%" stop-color="#F7F4EF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" rx="28" fill="url(#ecBg)"/>
+  <circle cx="840" cy="110" r="130" fill="#FFD66B" opacity="0.28"/>
+  <circle cx="110" cy="540" r="120" fill="#7655E8" opacity="0.12"/>
+
+  <!-- Top badge -->
+  <rect x="36" y="28" width="318" height="32" rx="16" fill="#25232C"/>
+  <text x="195" y="49" text-anchor="middle" fill="#EEE8FF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1">CONCEPT UI PREVIEW • FIGMA SLOT</text>
+
+  <!-- Desktop Browser Window -->
+  <rect x="44" y="84" width="648" height="476" rx="22" fill="#FFFFFF" stroke="#25232C" stroke-opacity="0.12" stroke-width="2"/>
+  <rect x="44" y="84" width="648" height="42" rx="22" fill="#F7F4EF"/>
+  <rect x="44" y="108" width="648" height="18" fill="#F7F4EF"/>
+  <circle cx="72" cy="105" r="5" fill="#FF805D"/>
+  <circle cx="90" cy="105" r="5" fill="#FFD66B"/>
+  <circle cx="108" cy="105" r="5" fill="#7655E8"/>
+  <rect x="140" y="95" width="230" height="20" rx="10" fill="#FFFFFF"/>
+  <text x="255" y="109" text-anchor="middle" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Loom &amp; Form • Minimal Storefront</text>
+
+  <!-- Storefront Header -->
+  <text x="72" y="156" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">LOOM.</text>
+  <rect x="200" y="139" width="230" height="26" rx="13" fill="#F7F4EF"/>
+  <text x="220" y="156" fill="#757084" font-family="Inter, system-ui, sans-serif" font-size="10.5">Search collections &amp; products...</text>
+  <rect x="572" y="139" width="90" height="26" rx="13" fill="#25232C"/>
+  <text x="617" y="156" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Cart (2)</text>
+
+  <!-- Storefront Hero Banner -->
+  <rect x="72" y="182" width="590" height="136" rx="18" fill="#25232C"/>
+  <circle cx="570" cy="250" r="58" fill="#7655E8" opacity="0.45"/>
+  <circle cx="608" cy="230" r="34" fill="#FFD66B" opacity="0.85"/>
+  <text x="98" y="218" fill="#FFD66B" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.1">NEW SEASON COLLECTION</text>
+  <text x="98" y="250" fill="#FFFFFF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="22" font-weight="700">Minimal Everyday Essentials</text>
+  <rect x="98" y="268" width="118" height="32" rx="16" fill="#7655E8"/>
+  <text x="157" y="288" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">Shop Catalog</text>
+
+  <!-- Category Chips -->
+  <rect x="72" y="334" width="66" height="26" rx="13" fill="#7655E8"/>
+  <text x="105" y="351" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">All</text>
+  <rect x="148" y="334" width="90" height="26" rx="13" fill="#F7F4EF"/>
+  <text x="193" y="351" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Apparel</text>
+  <rect x="248" y="334" width="96" height="26" rx="13" fill="#F7F4EF"/>
+  <text x="296" y="351" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Accessories</text>
+  <rect x="354" y="334" width="94" height="26" rx="13" fill="#F7F4EF"/>
+  <text x="401" y="351" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Home Goods</text>
+
+  <!-- 3 Product Cards -->
+  <rect x="72" y="376" width="184" height="162" rx="16" fill="#F7F4EF"/>
+  <rect x="86" y="390" width="156" height="84" rx="12" fill="#EEE8FF"/>
+  <rect x="136" y="408" width="56" height="48" rx="12" fill="#7655E8"/>
+  <text x="86" y="496" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Studio Backpack</text>
+  <text x="86" y="518" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11">[Price Placeholder]</text>
+
+  <rect x="275" y="376" width="184" height="162" rx="16" fill="#F7F4EF"/>
+  <rect x="289" y="390" width="156" height="84" rx="12" fill="#FFE8E0"/>
+  <circle cx="367" cy="432" r="24" fill="#FF805D"/>
+  <text x="289" y="496" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Ceramic Desk Lamp</text>
+  <text x="289" y="518" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11">[Price Placeholder]</text>
+
+  <rect x="478" y="376" width="184" height="162" rx="16" fill="#F7F4EF"/>
+  <rect x="492" y="390" width="156" height="84" rx="12" fill="#FFF4D1"/>
+  <rect x="546" y="410" width="48" height="44" rx="22" fill="#25232C"/>
+  <text x="492" y="496" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Minimal Watch</text>
+  <text x="492" y="518" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11">[Price Placeholder]</text>
+
+  <!-- Overlapping Responsive Mobile Cart & Checkout -->
+  <rect x="708" y="96" width="210" height="460" rx="32" fill="#25232C"/>
+  <rect x="718" y="106" width="190" height="440" rx="24" fill="#FFFFFF"/>
+  <rect x="778" y="114" width="70" height="12" rx="6" fill="#25232C"/>
+
+  <text x="734" y="152" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Shopping Cart</text>
+
+  <rect x="732" y="168" width="162" height="68" rx="12" fill="#F7F4EF"/>
+  <rect x="742" y="180" width="44" height="44" rx="8" fill="#EEE8FF"/>
+  <text x="796" y="198" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">Backpack</text>
+  <text x="796" y="218" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="10">Qty: 1</text>
+
+  <rect x="732" y="246" width="162" height="68" rx="12" fill="#F7F4EF"/>
+  <rect x="742" y="258" width="44" height="44" rx="8" fill="#FFE8E0"/>
+  <text x="796" y="276" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">Desk Lamp</text>
+  <text x="796" y="296" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="10">Qty: 1</text>
+
+  <rect x="732" y="330" width="162" height="86" rx="12" fill="#EEE8FF"/>
+  <text x="746" y="354" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">Order Summary</text>
+  <text x="746" y="376" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="10.5">Subtotal: [Placeholder]</text>
+  <text x="746" y="396" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="10.5">Shipping: Free</text>
+
+  <rect x="732" y="434" width="162" height="42" rx="21" fill="#7655E8"/>
+  <text x="813" y="459" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">Checkout Now</text>
+
+  <text x="480" y="608" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">E-Commerce Website — Responsive Storefront, Product Discovery &amp; Cart Concept</text>
+</svg>

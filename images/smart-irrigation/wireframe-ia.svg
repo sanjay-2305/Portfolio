@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" fill="none">
+  <rect width="960" height="520" rx="24" fill="#F7F8F7"/>
+  <rect x="34" y="30" width="265" height="30" rx="15" fill="#25232C"/>
+  <text x="166" y="50" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">IA &amp; WIREFRAME PLACEHOLDER</text>
+
+  <!-- Sitemap flow top -->
+  <rect x="380" y="76" width="200" height="44" rx="10" fill="#1B4332"/>
+  <text x="480" y="103" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">Farmer Home Dashboard</text>
+  <line x1="480" y1="120" x2="480" y2="146" stroke="#52796F" stroke-width="2"/>
+  <line x1="150" y1="146" x2="810" y2="146" stroke="#52796F" stroke-width="2"/>
+  <rect x="75" y="164" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#52796F" stroke-width="1.5"/>
+  <text x="150" y="188" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Water Monitor</text>
+  <rect x="295" y="164" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#52796F" stroke-width="1.5"/>
+  <text x="370" y="188" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Schedule Timer</text>
+  <rect x="515" y="164" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#52796F" stroke-width="1.5"/>
+  <text x="590" y="188" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Weather Forecast</text>
+  <rect x="735" y="164" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#52796F" stroke-width="1.5"/>
+  <text x="810" y="188" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Field Alerts</text>
+
+  <!-- 3 Low-Fi wireframe cards -->
+  <rect x="64" y="236" width="250" height="248" rx="16" fill="#FFFFFF" stroke="#99A1A0" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="84" y="256" width="120" height="16" rx="4" fill="#D9DEDD"/>
+  <rect x="84" y="286" width="210" height="68" rx="8" fill="#ECEFEF"/>
+  <rect x="84" y="368" width="98" height="54" rx="8" fill="#ECEFEF"/>
+  <rect x="196" y="368" width="98" height="54" rx="8" fill="#ECEFEF"/>
+  <text x="189" y="458" text-anchor="middle" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Lo-Fi 1: Dashboard</text>
+
+  <rect x="355" y="236" width="250" height="248" rx="16" fill="#FFFFFF" stroke="#99A1A0" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="375" y="256" width="140" height="16" rx="4" fill="#D9DEDD"/>
+  <circle cx="480" cy="336" r="46" stroke="#B7BFC0" stroke-width="8"/>
+  <rect x="375" y="400" width="210" height="26" rx="6" fill="#ECEFEF"/>
+  <text x="480" y="458" text-anchor="middle" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Lo-Fi 2: Moisture &amp; Tank</text>
+
+  <rect x="646" y="236" width="250" height="248" rx="16" fill="#FFFFFF" stroke="#99A1A0" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="666" y="256" width="130" height="16" rx="4" fill="#D9DEDD"/>
+  <rect x="666" y="290" width="210" height="36" rx="8" fill="#ECEFEF"/>
+  <rect x="666" y="338" width="210" height="36" rx="8" fill="#ECEFEF"/>
+  <rect x="666" y="386" width="210" height="36" rx="8" fill="#D9DEDD"/>
+  <text x="771" y="458" text-anchor="middle" fill="#5A5666" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Lo-Fi 3: Scheduling</text>
+</svg>

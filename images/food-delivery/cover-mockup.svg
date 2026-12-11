@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="foodBg" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2E5"/>
+      <stop offset="100%" stop-color="#FFFBF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" rx="28" fill="url(#foodBg)"/>
+  <circle cx="835" cy="520" r="145" fill="#FFD66B" opacity="0.35"/>
+  <circle cx="130" cy="115" r="110" fill="#FF805D" opacity="0.16"/>
+
+  <!-- Top concept badge -->
+  <rect x="36" y="28" width="318" height="32" rx="16" fill="#25232C"/>
+  <text x="195" y="49" text-anchor="middle" fill="#FFD66B" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1">CONCEPT UI PREVIEW • FIGMA SLOT</text>
+
+  <!-- Phone 1: Login / Welcome -->
+  <rect x="64" y="106" width="248" height="476" rx="34" fill="#25232C"/>
+  <rect x="74" y="116" width="228" height="456" rx="26" fill="#FFFFFF"/>
+  <rect x="148" y="124" width="80" height="12" rx="6" fill="#25232C"/>
+
+  <rect x="92" y="156" width="192" height="140" rx="22" fill="#FF6B35"/>
+  <circle cx="188" cy="216" r="36" fill="#FFF2E5"/>
+  <circle cx="188" cy="216" r="22" fill="#FFD66B"/>
+  <text x="188" y="276" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="17" font-weight="700">CraveDrop</text>
+
+  <text x="94" y="330" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="17" font-weight="700">Welcome Back</text>
+  <rect x="94" y="348" width="188" height="40" rx="12" fill="#FFF7EE" stroke="#F4D7BD"/>
+  <text x="110" y="372" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="11">Email or Phone</text>
+  <rect x="94" y="400" width="188" height="40" rx="12" fill="#FFF7EE" stroke="#F4D7BD"/>
+  <text x="110" y="424" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="11">Password</text>
+  <rect x="94" y="458" width="188" height="44" rx="22" fill="#FF6B35"/>
+  <text x="188" y="485" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="700">Sign In</text>
+  <text x="188" y="532" text-anchor="middle" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="11">New here? Create Account</text>
+
+  <!-- Phone 2 (Center Elevated): Restaurant Discovery & Food Cards -->
+  <rect x="356" y="76" width="256" height="506" rx="36" fill="#25232C"/>
+  <rect x="366" y="86" width="236" height="486" rx="28" fill="#FFFDF9"/>
+  <rect x="444" y="95" width="80" height="12" rx="6" fill="#25232C"/>
+
+  <text x="386" y="136" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">DELIVER TO HOME</text>
+  <text x="386" y="158" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Discover Fresh Meals</text>
+
+  <rect x="386" y="174" width="196" height="36" rx="18" fill="#FFF3E6"/>
+  <text x="408" y="196" fill="#9E6E47" font-family="Inter, system-ui, sans-serif" font-size="11">Search dishes or kitchens...</text>
+
+  <!-- Category pills -->
+  <rect x="386" y="224" width="58" height="28" rx="14" fill="#FF6B35"/>
+  <text x="415" y="242" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">All</text>
+  <rect x="452" y="224" width="64" height="28" rx="14" fill="#FFF3E6"/>
+  <text x="484" y="242" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Meals</text>
+  <rect x="524" y="224" width="62" height="28" rx="14" fill="#FFF3E6"/>
+  <text x="555" y="242" text-anchor="middle" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">Bowls</text>
+
+  <!-- Featured restaurant card -->
+  <rect x="386" y="268" width="196" height="148" rx="18" fill="#FFFFFF" stroke="#F4DFC8"/>
+  <rect x="396" y="278" width="176" height="82" rx="12" fill="#FFE0C2"/>
+  <circle cx="484" cy="319" r="28" fill="#FF805D"/>
+  <circle cx="484" cy="319" r="17" fill="#FFD66B"/>
+  <text x="402" y="382" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Spice Kitchen Hub</text>
+  <text x="402" y="400" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10.5">South Indian • 25–30 min</text>
+
+  <!-- Second item card -->
+  <rect x="386" y="430" width="196" height="86" rx="16" fill="#FFFFFF" stroke="#F4DFC8"/>
+  <rect x="398" y="442" width="62" height="62" rx="12" fill="#FFF0DB"/>
+  <circle cx="429" cy="473" r="18" fill="#FF6B35"/>
+  <text x="472" y="464" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">Artisan Meal Box</text>
+  <text x="472" y="484" fill="#8C7667" font-family="Inter, system-ui, sans-serif" font-size="10.5">Placeholder Menu</text>
+  <rect x="472" y="492" width="54" height="18" rx="9" fill="#FFF3E6"/>
+  <text x="499" y="505" text-anchor="middle" fill="#D4501F" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">+ Add</text>
+
+  <!-- Bottom nav -->
+  <rect x="386" y="530" width="196" height="28" rx="14" fill="#25232C"/>
+  <circle cx="422" cy="544" r="5" fill="#FF805D"/>
+  <circle cx="484" cy="544" r="5" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="546" cy="544" r="5" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- Phone 3: Order Tracking -->
+  <rect x="648" y="106" width="248" height="476" rx="34" fill="#25232C"/>
+  <rect x="658" y="116" width="228" height="456" rx="26" fill="#FFFFFF"/>
+  <rect x="732" y="124" width="80" height="12" rx="6" fill="#25232C"/>
+
+  <text x="678" y="164" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="16" font-weight="700">Live Order Tracking</text>
+  <rect x="678" y="182" width="188" height="148" rx="18" fill="#FFF4E8"/>
+  <!-- Map route -->
+  <path d="M708 292 C738 242, 792 268, 836 218" stroke="#FF6B35" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <circle cx="708" cy="292" r="10" fill="#25232C"/>
+  <circle cx="836" cy="218" r="11" fill="#FF6B35"/>
+
+  <rect x="678" y="346" width="188" height="132" rx="18" fill="#FFFDF9" stroke="#F4DFC8"/>
+  <text x="696" y="374" fill="#FF6B35" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">ON THE WAY</text>
+  <text x="696" y="398" fill="#25232C" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="15" font-weight="700">Arriving in 12 mins</text>
+  <circle cx="706" cy="434" r="7" fill="#43A047"/>
+  <text x="724" y="438" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11">Order Confirmed</text>
+  <circle cx="706" cy="458" r="7" fill="#FF6B35"/>
+  <text x="724" y="462" fill="#25232C" font-family="Inter, system-ui, sans-serif" font-size="11">Out for Delivery</text>
+
+  <rect x="678" y="494" width="188" height="44" rx="22" fill="#25232C"/>
+  <text x="772" y="521" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">Contact Rider</text>
+
+  <text x="480" y="614" text-anchor="middle" fill="#6E4736" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Food Delivery Mobile App — Login, Restaurant Discovery &amp; Order Tracking Concept</text>
+</svg>
